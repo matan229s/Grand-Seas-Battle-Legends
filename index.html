@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,user-scalable=no"><title>Grand Seas • Battle Legends v1.5</title>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,user-scalable=no"><title>Grand Seas • Battle Legends v1.6</title>
 <style>
 *{box-sizing:border-box;touch-action:manipulation}body{margin:0;background:#081626;color:#fff2cd;font:15px system-ui;user-select:none;overflow:hidden}canvas#sea{position:fixed;width:100%;height:100%;image-rendering:pixelated;touch-action:none}#ui{position:fixed;inset:0;pointer-events:none}button,input,select,.panel,.veil,.pad{pointer-events:auto}button,select{background:linear-gradient(#183952,#091a31);color:#fff0c1;border:1px solid #bc9555;padding:11px 15px;cursor:pointer;font:bold 15px Georgia;box-shadow:inset 0 0 0 3px #09162880,0 3px 6px #0005;border-radius:5px}button:hover,.chosen{border-color:#ffdb72;filter:brightness(1.25);box-shadow:0 0 14px #ffbd4844}button:disabled{opacity:.55;cursor:default}button:active{transform:translateY(2px)}.gold{color:#291704;background:linear-gradient(#ffe89a,#f5b446 70%,#d89234);border-color:#ffe7a3;box-shadow:inset 0 0 0 3px #a26725,0 4px 0 #592e18,0 0 22px #ffbe4244}
 header,footer,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{position:absolute;top:0;width:100%;padding:18px 3%;background:linear-gradient(#03132bea,transparent)}header b,.tag{background:#08182ee8;border:1px solid #b89154;padding:8px 15px;border-radius:5px}.push{margin-left:auto}.logo{position:absolute;top:45%;left:4%;width:48%;text-align:center;transform:translateY(-50%);filter:drop-shadow(0 4px 2px #07111c88)}h1,h2,h3{font-family:Georgia;margin:0;color:#ffdc8a}h1{font-size:7.25vw;letter-spacing:-.06em;line-height:1;color:#fff2bf;text-shadow:0 4px #b3682d,0 7px #301f23,0 0 20px #170e13;font-variant:small-caps;-webkit-text-stroke:1px #70401a}.sub{letter-spacing:.33em;font:bold 1.65vw Georgia;color:#ffdb83;text-shadow:0 2px #341627;margin:8px auto 5vh}.logo button{display:block;width:min(76%,360px);margin:14px auto;padding:14px;font-size:23px}.logo small,footer small{display:block;font:bold 11px system-ui;letter-spacing:2px;margin-top:4px;text-transform:uppercase}footer{position:absolute;bottom:0;background:linear-gradient(#102945f7,#061326);border-top:2px solid #bf9953;width:100%;padding:12px 3%;gap:0;justify-content:center}footer button{border:0;border-right:1px solid #d7bd7b44;box-shadow:none;background:none;border-radius:0;flex:1;padding:4px;font: bold 15px Georgia}footer button:last-child{border:0}canvas.art{image-rendering:pixelated;vertical-align:middle;width:36px;height:36px}footer canvas{display:block;margin:0 auto 7px}.veil{position:absolute;inset:0;display:grid;place-items:center;background:#031022a8;backdrop-filter:blur(4px);animation:appear .18s}@keyframes appear{from{opacity:0}}.panel{width:min(920px,96vw);max-height:92dvh;overflow:auto;touch-action:pan-y;background:linear-gradient(145deg,#142f49,#071426);border:2px solid #c49c58;box-shadow:0 10px 70px #0009,inset 0 0 0 4px #07192f;padding:20px;border-radius:9px}.panel *{touch-action:pan-y}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(214px,100%),1fr));gap:10px;margin:14px 0}.box{background:#041226aa;border:1px solid #385067;padding:13px;border-radius:6px;line-height:1.6}small,p{color:#bed2de}.gold small{color:#593311}p{line-height:1.5}progress{accent-color:#f8be51;width:100%;display:block}h2{font-size:28px}h3{margin:12px 0}#toast{position:fixed;top:21%;left:50%;transform:translateX(-50%);pointer-events:none;text-align:center;font-weight:bold;text-shadow:1px 2px 3px black;color:#ffdf89;background:#06142adc;border-radius:4px}.pad{position:absolute;bottom:3%;left:3%;width:112px;height:112px;border:2px solid #fff7;border-radius:50%;background:#18305266;touch-action:none}.pad i{position:absolute;left:35px;top:35px;width:38px;height:38px;border-radius:50%;background:#eee9}.touch{position:absolute;bottom:3%;right:2%;display:grid;grid-template-columns:repeat(3,48px);gap:5px}.touch button{padding:0;height:45px;touch-action:none}.ctrl{position:absolute;top:8px;right:9px}.ctrl button{padding:8px}
@@ -72,6 +72,13 @@ canvas.art{image-rendering:auto}.orchard{grid-template-columns:repeat(auto-fit,m
 [dir=rtl] .battleKey span{white-space:nowrap;letter-spacing:normal}
 [dir=rtl] .ctrl button{padding-inline:7px}
 @media(max-width:540px){[dir=rtl] footer button{padding-inline:2px;font-size:11px}.locale{padding:8px}}
+.gemcount,.spaceRow,.launch{display:flex;align-items:center;justify-content:center;gap:9px}.gemcount{color:#88f6ed;font:bold 18px system-ui}.gemcount i{width:18px;height:16px;display:inline-block;clip-path:polygon(22% 0,78% 0,100% 35%,50% 100%,0 35%);background:conic-gradient(from 0deg at 50% 35%,#d3fffa,#48e4f1,#1487d6,#72ffe1,#d3fffa)}.gemcount small{font-size:13px}.spaceRow{justify-content:space-between}.port{max-width:730px;margin:auto}.feature{display:flex;align-items:center;justify-content:center;gap:5%;background:radial-gradient(ellipse at center,#22536f66,transparent 75%);margin:12px 0}.feature canvas.art,.prize canvas.art{width:clamp(104px,20vh,178px);height:auto;filter:drop-shadow(0 5px 16px color-mix(in srgb,var(--a) 35%,transparent))}.port strong{color:var(--a);font:bold clamp(19px,4vh,32px) Georgia,system-ui}.port p{margin:6px 0 12px}.slots,.crew{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:16px 0}.slot,.outfit{display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(162deg,#143552,#091a2d);border:1px solid #38536d;min-width:0;gap:4px;padding:10px 3px;border-radius:12px;transition:background .2s,transform .2s}.slot.active,.outfit.active{border-color:#ffd269;background:linear-gradient(#573d28,#221e22);box-shadow:inset 0 0 0 1px #ffcf72}.slot canvas.art,.outfit canvas{width:min(100%,84px);height:auto}.outfit canvas{width:100%;image-rendering:pixelated}.outfit b{font-size:18px;color:var(--a)}.outfit span{font:13px system-ui;min-height:44px;padding:4px}.slot small,.outfit small,.subtle{font:13px system-ui;color:#9cc5d7}.active small{color:#ffe995}.slot.empty{color:#527188;font-size:26px;border-style:dashed}.launch{margin:15px auto;flex-wrap:wrap}.launch button{border-radius:8px}.launch .gold{padding-inline:26px}.port .subtle,.reveal,.summon{text-align:center}.summon canvas{display:block;width:min(100%,93vh);margin:auto}.prize{animation:unseal .48s ease-out}.reveal strong{display:block}.port details button{margin:4px}
+@keyframes unseal{0%{transform:scale(.76) translateY(10px)}65%{transform:scale(1.06)}100%{transform:scale(1)}}
+@media(max-width:650px){.crew{grid-template-columns:repeat(2,minmax(0,1fr))}.outfit canvas{max-width:122px}.slots{gap:4px}.slot{font-size:11px;overflow-wrap:anywhere}.slot small{font-size:10px}.port button{padding-inline:4px}.feature canvas.art{max-width:37vw}.launch button{font-size:14px}.gemcount small{display:none}.gemcount{font-size:13px;gap:3px}.gemcount i{width:14px;height:13px}header{gap:5px}header b{padding:5px}.feature{gap:3%}}
+@media(max-height:490px){.feature canvas.art{width:78px}.feature{margin:0}.slot canvas.art{width:44px}.slots,.launch{margin:6px 0}.outfit canvas{max-width:112px}.port button,.summon button{padding:6px}.summon canvas{max-height:52vh;object-fit:contain}.feature p{margin:3px 0}.port .subtle{margin:0}.prize canvas.art{width:70px}}
+@media(prefers-reduced-motion:reduce){.prize{animation:none}}
+footer .vaultLink{background:linear-gradient(#133d51,#0b2d3f);color:#85f9f1;border:1px solid #459599;border-radius:9px}header .gemcount{white-space:nowrap}.outfit canvas{aspect-ratio:10/9}.feature canvas.art,.prize canvas.art,.slot canvas.art{aspect-ratio:1} .outfit:hover,.slot:hover{border-color:#85eee6}.summon{overflow:hidden} .port .launch button:disabled{opacity:.55}
+@media(max-width:420px){.slot b{font-size:10px}.slot small{font-size:9px}.slot{padding-inline:1px}header b:first-child{max-width:33vw;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}header .gemcount{font-size:12px}.feature strong{font-size:17px}}
 </style>
 <canvas id=sea></canvas><div id=ui></div><div id=toast></div>
 <script>
@@ -80,7 +87,7 @@ const $=id=>document.getElementById(id),cv=$('sea'),ui=$('ui'),c=cv.getContext('
 let W,H,S,T=0,g=null,screenName='home',keys={},mx,my,joy=[0,0],aim=false,tid,menuArt,ctx=c;
 function resize(){W=cv.width=innerWidth;H=cv.height=innerHeight;S=clamp(min(W/800,H/520),.71,1.65);mx=W*.75;my=H/2;c.imageSmoothingEnabled=false;menuArt=null}
 onresize=resize;resize();
-const colors=['#bec8d2','#68ef98','#54baff','#cd83ff','#ffce50','#ff516d'],rar=['Common','Uncommon','Rare','Epic','Legendary','Mythical'],stats='Strength Vitality Endurance Agility Spirit Fruit-Mastery Recovery Precision'.split(' '),spirits=['Sovereign Will','Iron Spirit','Sixth Sense'],actions='Up Left Down Right Melee Shot Skill1 Skill2 Skill3 Skill4 Ultimate Spirit Dash Stats Pause Emote'.split(' '),defaults='KeyW KeyA KeyS KeyD Mouse0 Mouse2 KeyQ KeyE KeyR KeyF KeyX KeyZ Space Tab Escape KeyT'.split(' ');
+const colors=['#bec8d2','#68ef98','#54baff','#cd83ff','#ffce50','#ff516d'],rar=['Common','Uncommon','Rare','Epic','Legendary','Mythical'],stats='Strength Vitality Endurance Agility Spirit Fruit-Mastery Recovery Precision'.split(' '),spirits=['Conqueror’s Haki','Iron Spirit','Sixth Sense'],actions='Up Left Down Right Melee Shot Skill1 Skill2 Skill3 Skill4 Ultimate Spirit Dash Stats Pause Emote'.split(' '),defaults='KeyW KeyA KeyS KeyD Mouse0 Mouse2 KeyQ KeyE KeyR KeyF KeyX KeyZ Space Tab Escape KeyT'.split(' ');
 let d={gold:0,pearls:0,xp:0,premium:false,claimed:{},quests:{},master:{},nodes:{},sp:[0,0,0],path:{},spirit:0,fruit:0,skins:{},wear:{},runs:[],records:[0,0,0,0],bind:defaults.slice(),fx:75,shake:55,music:35,sound:60,season:Math.floor(Date.now()/7776000000)};
 try{Object.assign(d,JSON.parse(localStorage.grandSeas3||'{}'))}catch{}
 const locales={en:'English',he:'עברית',ar:'العربية (إسرائيل)'}
@@ -90,6 +97,7 @@ function defaultLanguage(){
  return /^(Asia\/(Jerusalem|Tel_Aviv)|Israel)$/i.test(tz)||/^(he|iw)(-|$)|^[a-z]{2,3}(-[a-z]{4})?-IL($|-)/i.test(tag)?'he':'en'
 }
 const originalText=[["Settings","הגדרות","الإعدادات"],["Language","שפה","اللغة"],["Automatic","אוטומטי","تلقائي"],["Captain","קפטן","قبطان"],["Sea Lord","אדון הים","سيد البحار"],["Play PvE","נגד המחשב","ضد الكمبيوتر"],["Endless Survival","הישרדות אינסופית","بقاء بلا نهاية"],["Play PvP","זירת קרב","ساحة المعركة"],["Battle Royale","באטל רויאל","باتل رويال"],["Offline Bots","בוטים ללא רשת","خصوم آليون دون إنترنت"],["Sandbox","מצב אימון","ساحة التدريب"],["Test every fruit and weapon","נסו את כל הפירות והנשקים","جرّب كل الفواكه والأسلحة"],["Battle Pass","כרטיס עונתי","بطاقة الموسم"],["Skill Tree","עץ מיומנויות","شجرة المهارات"],["Fruit Collection","אוסף פירות","مجموعة الفواكه"],["Inventory","מלאי","المخزون"],["Challenges","אתגרים","التحديات"],["Cosmetics","מראה","المظهر"],["Leaderboards","שיאים","الأرقام القياسية"],["Sound & display","שמע ותצוגה","الصوت والعرض"],["Music","מוזיקה","الموسيقى"],["Sound effects","אפקטים קוליים","المؤثرات الصوتية"],["Ability effects","אפקטים של יכולות","مؤثرات القدرات"],["Screen shake","רעידות מסך","اهتزاز الشاشة"],["Control size","גודל הפקדים","حجم أزرار التحكم"],["Touch controls","שליטה במגע","التحكم باللمس"],["Left stick moves. Tideblade and Long rifle fire on release. Hold to charge. Other guns fire continuously. Drag a skill to aim and release to cast. Tap to target the nearest enemy.","זזים בעזרת הג׳ויסטיק השמאלי. עם להב הגאות והרובה הארוך, לחיצה ממושכת טוענת את המתקפה ושחרור מפעיל אותה. שאר כלי הנשק יורים ברצף. גררו יכולת כדי לכוון ושחררו כדי לתקוף. הקשה מכוונת לאויב הקרוב.","استخدم عصا التحكم اليسرى للحركة. عند استخدام نصل المدّ أو البندقية الطويلة، اضغط مطولًا للشحن وأفلت للهجوم. تطلق الأسلحة الأخرى باستمرار. اسحب المهارة للتصويب وأفلت لاستخدامها، أو انقر لاستهداف أقرب عدو."],["Fruit mastery unlocks skills. Tap Open near a chest or press G. Fruit chance 15%. Level 5 guarantees a choice in survival.","שליטה בפרי פותחת יכולות. ליד תיבה לחצו על פתיחה או על G. הסיכוי לפרי הוא 15%. במצב הישרדות מקבלים בחירה ברמה 5.","إتقان الفاكهة يفتح المهارات. اضغط على فتح قرب الصندوق أو على G. فرصة الحصول على فاكهة 15٪. في وضع البقاء يمكنك اختيار فاكهة عند المستوى 5."],["Keyboard & mouse","מקלדת ועכבר","لوحة المفاتيح والفأرة"],["Reset controls","איפוס מקשים","إعادة ضبط الأزرار"],["Press key…","לחצו על מקש…","اضغط على مفتاح…"],["Up","למעלה","أعلى"],["Left","שמאלה","يسار"],["Down","למטה","أسفل"],["Right","ימינה","يمين"],["Melee","קרב קרוב","اشتباك"],["Shot","ירי","إطلاق"],["Skill1","יכולת 1","مهارة 1"],["Skill2","יכולת 2","مهارة 2"],["Skill3","יכולת 3","مهارة 3"],["Skill4","יכולת 4","مهارة 4"],["Ultimate","אולטימטיבי","الضربة القاضية"],["Spirit","רוח","الروح"],["Dash","זינוק","اندفاع"],["Stats","נתונים","الخصائص"],["Pause","השהיה","إيقاف مؤقت"],["Resume","המשך","متابعة"],["Restart","התחלה מחדש","إعادة البدء"],["End voyage","סיום המסע","إنهاء الرحلة"],["Main menu","תפריט ראשי","القائمة الرئيسية"],["Play again","משחק נוסף","العب مجددًا"],["Victory","ניצחון","انتصار"],["Defeat","תבוסה","هزيمة"],["Knockouts","חיסולים","إقصاءات"],["Damage","נזק","ضرر"],["Time","זמן","الوقت"],["eliminations","חיסולים","إقصاءات"],["All fruits unlocked","כל הפירות זמינים","جميع الفواكه متاحة"],["Max mastery","שליטה מרבית","إتقان كامل"],["Practice","אימון","تدرّب"],["Spawn enemy","זימון אויב","استدعاء عدو"],["Spawn boss","זימון בוס","استدعاء زعيم"],["Clear","ניקוי","إزالة الكل"],["Energy normal","אנרגיה רגילה","طاقة عادية"],["Energy","אנרגיה","الطاقة"],["Cooldowns on","זמני המתנה פעילים","الانتظار مفعّل"],["Cooldowns off","ללא זמני המתנה","دون انتظار"],["Choose your weapon","בחרו נשק","اختر سلاحك"],["Twin pistols","זוג אקדחים","مسدسان"],["Skirmisher","צלף נייד","مناوش"],["Rapid shots for moving fights","ירי מהיר תוך כדי תנועה","إطلاق سريع أثناء الحركة"],["Blunderbuss","רובה ציד","بندقية صيد"],["Brawler","לוחם מקרוב","مقاتل قريب"],["Five pellets at close range","חמישה קליעים לטווח קצר","خمس طلقات من مسافة قريبة"],["Long rifle","רובה ארוך","بندقية طويلة"],["Sharpshooter","צלף","قنّاص"],["Hold to focus • Release a piercing shot","החזיקו כדי לכוון ושחררו לירי חודר","اضغط مطولًا للتركيز وأفلت لإطلاق رصاصة خارقة"],["Tideblade","להב הגאות","نصل المدّ"],["Swordsman","סייף","مبارز"],["Tap to slash • 0.4s. Hold and release a crescent","הקשה לחיתוך כל 0.4 שניות. החזיקו ושחררו לשיגור סהר","انقر للقطع كل 0.4 ثانية. اضغط مطولًا ثم أفلت لإطلاق هلال"],["Move left • Drag Aim to shoot • Drag skills and release","זוזו משמאל • גררו לכיוון ולירי • גררו ושחררו יכולת","تحرّك بالعصا اليسرى • اسحب للتصويب والإطلاق • اسحب المهارة وأفلت"],["Move","תנועה","تحرّك"],["Aim & fire","כוון וירה","صوّب وأطلق"],["Slash","חיתוך","قطع"],["Focus","מיקוד","تركيز"],["Open chest","פתיחת תיבה","فتح الصندوق"],["Find a fruit first","קודם צריך למצוא פרי","اعثر على فاكهة أولًا"],["Find a fruit","חפשו פרי","ابحث عن فاكهة"],["No fruit","ללא פרי","دون فاكهة"],["Low energy","אין מספיק אנרגיה","الطاقة غير كافية"],["Requires mastery","דרגת שליטה נדרשת","مستوى الإتقان المطلوب"],["Wave clear","הגל הסתיים","اكتملت الموجة"],["Wave","גל","الموجة"],["enemies","אויבים","أعداء"],["alive","בחיים","أحياء"],["Zone","אזור","المنطقة"],["Spectating crewmate","צפייה בחבר הצוות","مشاهدة زميلك"],["Lv","רמה","مستوى"],["EN","אנרגיה","طاقة"],["XP","ניסיון","خبرة"],["HP","חיים","صحة"],["Choose a bonus","בחרו בונוס","اختر مكافأة"],["Level 5 reward","פרס לרמה 5","مكافأة المستوى 5"],["Keep or replace?","לשמור או להחליף?","الاحتفاظ أم الاستبدال؟"],["Replace fruit","החלפת פרי","استبدال الفاكهة"],["Keep current","שמירת הפרי הנוכחי","الاحتفاظ بالحالية"],["Fruit drop","פרי שנפל","فاكهة سقطت"],["Treasure chest","תיבת אוצר","صندوق كنز"],["Crate","ארגז","صندوق"],["Treasure opened","התיבה נפתחה","فُتح الكنز"],["Practice fruit","פרי אימון","فاكهة تدريب"],["Kept higher rarity fruit","הפרי הנדיר יותר נשמר","احتفظت بالفاكهة الأندر"],["weapon & armor","נשק ושריון","سلاح ودرع"],["Power surge • 11s","תגבור כוח ל־11 שניות","تعزيز القوة لمدة 11 ثانية"],["Supply drop • gold star","אספקה • כוכב זהב","إمدادات • نجمة ذهبية"],["40 captains • Offline bots only. Find gear and fruits. Stay inside the ring. All fruit moves unlock on pickup. No saved combat upgrades.","40 קפטנים מול בוטים בלבד, ללא רשת. אספו ציוד ופירות והישארו בתוך המעגל. כל יכולות הפרי נפתחות באיסוף. שדרוגי קרב שמורים אינם פעילים.","40 قبطانًا مع خصوم آليين دون إنترنت. اجمع العتاد والفواكه وابق داخل الدائرة. تتاح كل مهارات الفاكهة عند التقاطها. لا تُستخدم ترقيات القتال المحفوظة."],["Solo","יחיד","فردي"],["39 bots","39 בוטים","39 خصمًا آليًا"],["Duo","זוג","ثنائي"],["AI crewmate","שותף ממוחשב","زميل آلي"],["cyan ally","השותף בתכלת","الحليف باللون السماوي"],["Common","רגיל","شائع"],["Uncommon","לא שכיח","غير شائع"],["Rare","נדיר","نادر"],["Epic","אפי","ملحمي"],["Legendary","אגדי","أسطوري"],["Mythical","מיתולוגי","خرافي"],["Elemental","יסודי","عنصري"],["Mutation","מוטציה","تحوّل"],["Beast","חיה","وحش"],["Undiscovered","טרם התגלה","غير مكتشف"],["Chests unlock fruits permanently. Gear lasts one voyage.","פירות מתיבות נשארים לתמיד. ציוד נשמר למסע אחד.","تبقى فواكه الصناديق معك دائمًا. يدوم العتاد لرحلة واحدة."],["Select a fruit to view abilities and equip.","בחרו פרי לצפייה ביכולות ולשימוש בו.","اختر فاكهة لعرض مهاراتها وتجهيزها."],["Gear tier","דרגת ציוד","رتبة العتاد"],["Mastery tree","עץ השליטה","شجرة الإتقان"],["Mastery","שליטה","إتقان"],["Reach → Force + Efficiency → Awakening","טווח ← עוצמה ויעילות ← התעוררות","المدى ← القوة والكفاءة ← الصحوة"],["Reach","טווח","المدى"],["Force","עוצמה","القوة"],["Efficiency","יעילות","الكفاءة"],["Awakening","התעוררות","الصحوة"],["Equip","בחירה","تجهيز"],["Find in treasure","ניתן למצוא בתיבות","ابحث في الكنوز"],["Collection","אוסף","المجموعة"],["Strength","כוח","القوة"],["Vitality","חיוניות","الحيوية"],["Endurance","סיבולת","التحمل"],["Agility","זריזות","الرشاقة"],["Fruit-Mastery","שליטה בפרי","إتقان الفاكهة"],["Fruit Mastery","שליטה בפרי","إتقان الفاكهة"],["Recovery","התאוששות","التعافي"],["Precision","דיוק","الدقة"],["Weapon damage","נזק נשק","ضرر السلاح"],["Maximum HP","חיים מרביים","الصحة القصوى"],["Maximum health","חיים מרביים","الصحة القصوى"],["Armor and energy","שריון ואנרגיה","الدرع والطاقة"],["Movement and gun speed","מהירות תנועה וירי","سرعة الحركة والإطلاق"],["Will damage","נזק כוח רצון","ضرر الإرادة"],["Shockwave damage","נזק גל הדף","ضرر موجة الصدمة"],["Fruit damage","נזק פרי","ضرر الفاكهة"],["HP and energy regeneration","חידוש חיים ואנרגיה","استعادة الصحة والطاقة"],["Health and energy regen","חידוש חיים ואנרגיה","استعادة الصحة والطاقة"],["Critical chance","סיכוי לפגיעה קריטית","فرصة ضربة حرجة"],["Armor","שריון","درع"],["Healing","ריפוי","شفاء"],["Critical focus","מיקוד קריטי","تركيز حرج"],["Weapon power","עוצמת נשק","قوة السلاح"],["Movement speed","מהירות תנועה","سرعة الحركة"],["Max health","חיים מרביים","الصحة القصوى"],["Energy recovery","חידוש אנרגיה","استعادة الطاقة"],["Each survival level grants 3 stat points and 1 talent point. Builds reset each voyage.","בכל רמת הישרדות מקבלים 3 נקודות תכונה ונקודת כישרון אחת. החלוקה מתאפסת בכל מסע.","يمنحك كل مستوى بقاء 3 نقاط خصائص ونقطة موهبة. تُصفّر الترقيات في كل رحلة."],["stat points","נקודות תכונה","نقاط خصائص"],["talent points","נקודות כישרון","نقاط مواهب"],["Reset stats","איפוס תכונות","إعادة ضبط الخصائص"],["Warrior","לוחם","محارب"],["Elemental Master","אדון היסודות","سيد العناصر"],["Sovereign","שליט","حاكم"],["Assassin","מתנקש","مغتال"],["Guardian","שומר","حارس"],["Long reach","טווח ארוך","مدى بعيد"],["Heavy swing","מכה כבדה","ضربة قوية"],["Blood feast","משתה דם","وليمة الدم"],["Infusion","העצמה","تعزيز"],["Quick cast","הטלה מהירה","إلقاء سريع"],["Star burst","פרץ כוכבים","انفجار نجمي"],["Resonance","תהודה","رنين"],["Quick will","רצון מהיר","إرادة سريعة"],["Royal echo","הד מלכותי","صدى ملكي"],["Flurry","סערה","وابل"],["Fleet step","צעד קל","خطوة سريعة"],["Blade dance","ריקוד להבים","رقصة الشفرات"],["Plating","ציפוי מגן","تصفيح"],["Second wind","כוחות מחודשים","نَفَس ثانٍ"],["Sanctum","מקדש","محراب"],["More weapon reach","טווח נשק מוגדל","مدى سلاح أطول"],["Heal 4% of damage","ריפוי בשיעור 4% מהנזק","استعادة صحة تعادل 4٪ من الضرر"],["Faster skill recovery","זמן המתנה קצר יותר ליכולות","استعادة أسرع للمهارات"],["Cast a nova with skills","יכולות יוצרות פיצוץ אנרגיה","تُطلق المهارات انفجار طاقة"],["Faster spirit recovery","טעינת רוח מהירה","استعادة الروح أسرع"],["Spirit casts blast nearby foes","הפעלת רוח פוגעת באויבים קרובים","تضرب الروح الأعداء القريبين"],["24% gun speed or blade power","24% למהירות הירי או לעוצמת הלהב","24٪ لسرعة الرمي أو قوة النصل"],["Faster dash","זינוק מהיר יותר","اندفاع أسرع"],["Dash marks and hurts foes","זינוק מסמן אויבים ופוגע בהם","الاندفاع يحدد الأعداء ويؤذيهم"],["HP per second","חיים בשנייה","صحة في الثانية"],["Shield on every dash","מגן בכל זינוק","درع مع كل اندفاع"],["Spiritual mastery","שליטה ברוח","إتقان الروح"],["Sovereign Will","רצון השליט","إرادة الحاكم"],["Iron Spirit","רוח ברזל","روح الحديد"],["Sixth Sense","חוש שישי","الحاسة السادسة"],["Will","רצון","إرادة"],["Iron","ברזל","حديد"],["Sense","חוש","حس"],["casts","הפעלות","استخدامات"],["Wider wave","גל רחב","موجة أوسع"],["Empower blade","חיזוק להב","تقوية النصل"],["Double shock","הלם כפול","صدمة مزدوجة"],["Longer guard","הגנה ממושכת","حماية أطول"],["Shield","מגן","درع"],["Armor pierce","חדירת שריון","اختراق الدرع"],["Longer sight","ראייה ממושכת","رؤية أطول"],["Auto evade","חמיקה אוטומטית","تفادٍ تلقائي"],["Triple evade","חמיקה משולשת","تفادٍ ثلاثي"],["Weekly","שבועי","أسبوعي"],["Daily","יומי","يومي"],["Defeat survival enemies","הביסו אויבים בהישרדות","اهزم أعداء وضع البقاء"],["Clear waves","השלימו גלים","أكمل الموجات"],["Use spiritual powers","השתמשו בכוחות רוח","استخدم قوى الروح"],["Open treasure chests","פתחו תיבות אוצר","افتح صناديق الكنز"],["Defeat rival captains","הביסו קפטנים יריבים","اهزم القباطنة المنافسين"],["Defeat bosses","הביסו בוסים","اهزم الزعماء"],["Reach wave","הגיעו לגל","بلوغ الموجة"],["Win battle royale","נצחו בבאטל רויאל","فز في باتل رويال"],["Deal fruit damage","גרמו נזק בעזרת פירות","ألحق ضررًا بالفواكه"],["Claim daily rewards","אספו פרסים יומיים","استلم المكافآت اليومية"],["Claimed","נאסף","تم الاستلام"],["Claim","איסוף","استلام"],["Season","עונה","الموسم"],["days left","ימים נותרו","يوم متبقٍ"],["Premium active","פרימיום פעיל","المميز مفعّل"],["Unlock premium","פתיחת פרימיום","فتح المسار المميز"],["Earn pearls through challenges. Premium contains cosmetics only.","השלימו אתגרים כדי להרוויח פנינים. פרימיום כולל פריטי מראה בלבד.","اكسب اللآلئ من التحديات. المسار المميز يحتوي على عناصر تجميلية فقط."],["Premium","פרימיום","مميز"],["Tier","דרגה","رتبة"],["Free","חינם","مجاني"],["Coat","מעיל","معطف"],["Blade","להב","نصل"],["Aura","הילה","هالة"],["Trail","שובל","أثر"],["Finisher","מכת סיום","ضربة نهائية"],["Emote","מחווה","تعبير"],["Banner","דגל","راية"],["Title","תואר","لقب"],["Gold","זהב","ذهب"],["Pearls","פנינים","لآلئ"],["Cosmetic rewards from both pass tracks. Press","פריטי מראה משני מסלולי העונה. לחצו על","عناصر تجميلية من كلا المسارين. اضغط على"],["to emote.","לביצוע מחווה.","لإظهار تعبير."],["Default","ברירת מחדל","افتراضي"],["Style","סגנון","نمط"],["Personal survival records · This browser","שיאי הישרדות אישיים · בדפדפן זה","أرقام البقاء الشخصية · هذا المتصفح"],["Kills","חיסולים","إقصاءات"],["KOs","חיסולים","إقصاءات"],["Seconds","שניות","ثوانٍ"],["Local runs","משחקים קודמים","الجولات المحلية"],["Finish a voyage to record a score.","סיימו מסע כדי לשמור תוצאה.","أنه الرحلة لتسجيل النتيجة."],["Fruit","פרי","فاكهة"],["Storage unavailable • session only","השמירה לא זמינה • להפעלה זו בלבד","التخزين غير متاح • لهذه الجلسة فقط"],["Palm Cay","אי הדקלים","جزيرة النخيل"],["Cinder Reef","שונית הגחלים","شعاب الجمر"],["Frost Crown","כתר הכפור","تاج الصقيع"],["Fort Breaker","מבצר השברים","حصن الكسّارة"],["Nightwood","יער הלילה","غابة الليل"],["Skyreach","פסגת השמיים","قمة السماء"],["Lost Sands","החולות האבודים","الرمال الضائعة"],["Flame Fruit","פרי הלהבה","فاكهة اللهب"],["Flame","להבה","اللهب"],["Flare Fist","אגרוף אש","قبضة النار"],["Fan of Flames","מניפת אש","مروحة اللهب"],["Flashover","הבזק אש","وميض النار"],["Pyre Cage","כלוב להבות","قفص اللهب"],["Solar Inferno","תופת השמש","جحيم الشمس"],["Fireballs leave burning ground. Dash paints a trail. Your ultimate rains fire.","כדורי האש מציתים את הקרקע. הזינוק משאיר שביל אש ומתקפת העל ממטירה אש.","تشعل الكرات النارية الأرض. يترك الاندفاع أثرًا ناريًا وتمطر الضربة القاضية نارًا."],["Ice Fruit","פרי הקרח","فاكهة الجليد"],["Ice","קרח","الجليد"],["Glacier Path","שביל קרח","درب الجليد"],["Cold Snap","גל קור","موجة برد"],["Frost Prison","כלא קרח","سجن الجليد"],["Glacial Wall","חומת קרח","جدار جليدي"],["Winterfall","חורף נצחי","شتاء قارس"],["Ice lances freeze targets. Strike slowed enemies again to shatter them.","חניתות הקרח מקפיאות מטרות. פגעו שוב באויבים מואטים כדי לנפץ אותם.","تجمّد رماح الجليد الأهداف. اضرب الأعداء البطيئين مجددًا لتحطيمهم."],["Lightning Fruit","פרי הברק","فاكهة البرق"],["Lightning","ברק","البرق"],["Arc Relay","שרשרת ברקים","سلسلة البرق"],["Volt Step","צעד חשמלי","خطوة كهربائية"],["Thunder Lance","חנית רעם","رمح الرعد"],["Spark Fan","מניפת ניצוצות","مروحة الشرر"],["Sky Splitter","מבקע שמיים","شاقّ السماء"],["Forked lightning jumps between enemies and restores energy on contact.","הברק עובר בין אויבים ומשיב אנרגיה בכל פגיעה.","ينتقل البرق بين الأعداء ويعيد الطاقة مع كل إصابة."],["Light Fruit","פרי האור","فاكهة الضوء"],["Light","אור","الضوء"],["Dawn Ray","קרן שחר","شعاع الفجر"],["Glint Dash","זינוק מנצנץ","اندفاع لامع"],["Star Bolt","קליע כוכב","سهم نجمي"],["Prism Link","קשר מנסרות","وصلة المنشور"],["Radiance","זוהר","إشراق"],["Prism rays split on impact. Light step leaves a delayed flash.","קרני האור מתפצלות בפגיעה. הזינוק מותיר הבזק מושהה.","تنقسم الأشعة عند الإصابة ويترك الاندفاع وميضًا متأخرًا."],["Dark Fruit","פרי החושך","فاكهة الظلام"],["Dark","חושך","الظلام"],["Abyss Pull","משיכת תהום","جذب الهاوية"],["Eclipse Pit","בור ליקוי","حفرة الكسوف"],["Night Orb","כדור לילה","كرة الليل"],["Midnight Ray","קרן חצות","شعاع منتصف الليل"],["Black Horizon","אופק שחור","الأفق الأسود"],["Gravity wells swallow shots and pull foes into a collapsing core.","המערבולת בולעת קליעים ומושכת אויבים לליבה שקורסת.","تبتلع الدوامة الطلقات وتسحب الأعداء إلى مركز ينهار."],["Magma Fruit","פרי המאגמה","فاكهة الصهارة"],["Magma","מאגמה","الصهارة"],["Lava Bomb","פצצת לבה","قنبلة الحمم"],["Hot Springs","מעיינות חמים","ينابيع ساخنة"],["Eruption","התפרצות","ثوران"],["Molten Core","ליבה מותכת","لب منصهر"],["Caldera","לוע הר הגעש","فوهة البركان"],["Volcanic eruptions travel along the ground and leave molten rock.","התפרצויות נעות לאורך הקרקע ומשאירות סלע מותך.","تنتشر الثورات على الأرض وتخلّف صخورًا منصهرة."],["Sand Fruit","פרי החול","فاكهة الرمل"],["Sand","חול","الرمل"],["Grit Spray","רסס חול","رذاذ الرمل"],["Dune Spear","חנית דיונה","رمح الكثبان"],["Quicksand","חול טובעני","رمال متحركة"],["Dust Step","צעד אבק","خطوة الغبار"],["Sandstorm","סופת חול","عاصفة رملية"],["Moving sand columns carry enemies sideways. Dunes slow pursuers.","עמודי חול מסיטים אויבים הצידה ודיונות מאטות רודפים.","تزيح أعمدة الرمل الأعداء جانبًا وتبطئ الكثبان المطاردين."],["Smoke Fruit","פרי העשן","فاكهة الدخان"],["Smoke","עשן","الدخان"],["Mist Slip","חמקנות","انزلاق الضباب"],["Haze Pool","עננת עשן","بركة الدخان"],["Smoke Fan","מניפת עשן","مروحة الدخان"],["Fog Guard","מגן ערפל","درع الضباب"],["Whiteout","מסך לבן","ستار أبيض"],["Vanish into smoke, leaving a decoy that bursts behind you.","היעלמו בעשן והשאירו מאחור כפיל שמתפוצץ.","اختفِ في الدخان واترك خلفك طُعمًا ينفجر."],["Snow Fruit","פרי השלג","فاكهة الثلج"],["Snow","שלג","الثلج"],["Drift Sleet","סחף שלג","انجراف ثلجي"],["Hailstone","ברד","حبّة بَرَد"],["Flurry Link","שרשרת פתיתים","سلسلة الثلج"],["Snow Globe","כדור שלג","كرة الثلج"],["Avalanche","מפולת","انهيار ثلجي"],["Snowdrifts grow as they roll. Your blizzard follows you.","כדורי השלג גדלים בגלגול. סופת השלג עוקבת אחריכם.","تكبر كرات الثلج أثناء تدحرجها وتتبعك العاصفة."],["Gas Fruit","פרי הגז","فاكهة الغاز"],["Gas","גז","الغاز"],["Vapor Field","שדה אדים","حقل البخار"],["Fume Jet","סילון גז","نفث الغاز"],["Toxic Cloud","ענן רעיל","سحابة سامة"],["Vacuum","ריק","فراغ"],["Poison Sky","שמיים רעילים","سماء سامة"],["Gas clouds linger. Ignite existing clouds with your jet for explosions.","ענני הגז נשארים בזירה. הציתו אותם בסילון כדי לפוצץ אותם.","تبقى سحب الغاز في الساحة. أشعلها بالنفث لتنفجر."],["Swamp Fruit","פרי הביצה","فاكهة المستنقع"],["Swamp","ביצה","المستنقع"],["Mire Grip","אחיזת בוץ","قبضة الوحل"],["Bog Pool","בריכת ביצה","بركة الوحل"],["Reed Guard","מגן קנים","درع القصب"],["Mud Ball","כדור בוץ","كرة طين"],["Floodplain","הצפה","فيضان"],["Swamp vines anchor nearby enemies and drain their health.","גפני הביצה כובלות אויבים קרובים ושואבות מהם חיים.","تقيّد الكروم الأعداء القريبين وتمتص صحتهم."],["Rubber Fruit","פרי הגומי","فاكهة المطاط"],["Rubber","גומי","المطاط"],["Spring Punch","אגרוף קפיצי","لكمة نابضة"],["Slingshot","רוגטקה","مقلاع"],["Bounce Back","ניתור חוזר","ارتداد"],["Fist Barrage","מטח אגרופים","وابل اللكمات"],["Giant Stamp","רמיסת ענק","دوسة عملاقة"],["Stretch your fist across the arena. Pull yourself toward a struck target.","מתחו אגרוף לאורך הזירה ומשכו את עצמכם אל המטרה.","مدّ قبضتك عبر الساحة واسحب نفسك نحو الهدف المصاب."],["Quake Fruit","פרי הרעידה","فاكهة الزلزال"],["Quake","רעידה","الزلزال"],["Fault Line","קו שבר","خط الصدع"],["Rock Shot","קליע סלע","قذيفة صخرية"],["Split Earth","ביקוע אדמה","شق الأرض"],["Afterpull","משיכה חוזרת","جذب عكسي"],["Continental Break","שבר יבשות","صدع القارات"],["Faults erupt in sequence. Your ultimate splits the ground in eight directions.","הסדקים מתפרצים בזה אחר זה. מתקפת העל בוקעת את הקרקע לשמונה כיוונים.","تتوالى الصدوع وتشق الضربة القاضية الأرض في ثمانية اتجاهات."],["Gravity Fruit","פרי הכבידה","فاكهة الجاذبية"],["Gravity","כבידה","الجاذبية"],["Orbit Well","באר כבידה","بئر الجاذبية"],["Meteor Toss","הטלת מטאור","رمي النيزك"],["Heavy Ray","קרן כבדה","شعاع ثقيل"],["Mass Field","שדה מסה","حقل الكتلة"],["Star Collapse","קריסת כוכב","انهيار نجم"],["Orbiting stones intercept shots. Meteor Toss slings debris downrange.","אבנים מקיפות אתכם וחוסמות ירי. הטלת מטאור משגרת שברים למרחק.","تعترض الصخور الدائرة الطلقات ويقذف النيزك الحطام بعيدًا."],["Control Fruit","פרי השליטה","فاكهة التحكم"],["Control","שליטה","التحكم"],["Surgical Field","שדה ניתוח","مجال الجراحة"],["Reposition","החלפת מקום","تبديل المواقع"],["Phase Cut","חיתוך מרחבי","قطع طوري"],["Gamma Edge","להב גמא","نصل غاما"],["Domain","תחום","النطاق"],["Create a surgical field, swap positions and cut every enemy inside.","צרו שדה ניתוח, החליפו מיקום וחתכו את כל האויבים שבתוכו.","أنشئ مجالًا جراحيًا وبدّل المواقع واقطع كل عدو داخله."],["Venom Fruit","פרי הארס","فاكهة السم"],["Venom","ארס","السم"],["Fang","ניב","ناب"],["Venom Spray","רסס ארס","رذاذ السم"],["Acid Pool","בריכת חומצה","بركة حمض"],["Toxic Link","קשר רעיל","رابط سام"],["Plague","מגפה","وباء"],["Venom spreads to nearby enemies when a poisoned foe falls.","כשאויב מורעל נופל הארס עובר לאויבים סמוכים.","ينتشر السم بين الأعداء القريبين عند سقوط عدو مسموم."],["Dough Fruit","פרי הבצק","فاكهة العجين"],["Dough","בצק","العجين"],["Sticky Fan","מניפה דביקה","مروحة لاصقة"],["Dough Shield","מגן בצק","درع العجين"],["Sugar Bomb","פצצת סוכר","قنبلة السكر"],["Rolling Pin","מערוך","شوبك"],["Kneading Fury","זעם הלישה","غضب العجن"],["Sticky dough binds crowds. Roll forward with a growing shield.","הבצק הדביק לוכד קבוצות. התגלגלו קדימה עם מגן שגדל.","يقيّد العجين اللزج الحشود. تدحرج للأمام بدرع يكبر."],["String Fruit","פרי החוט","فاكهة الخيط"],["String","חוט","الخيط"],["Silk Cut","חיתוך משי","قطع الحرير"],["Thread Fan","מניפת חוטים","مروحة الخيوط"],["Reel In","משיכה","سحب"],["Cross Stitch","תפר צלב","غرزة متقاطعة"],["Bird Net","רשת ציפורים","شبكة الطيور"],["Tether enemies and pull them together for a crosscut.","קשרו אויבים ומשכו אותם יחד לחיתוך צולב.","اربط الأعداء واجمعهم لتنفيذ ضربة متقاطعة."],["Paw Fruit","פרי הכפה","فاكهة الكف"],["Paw","כפה","الكف"],["Air Pad","כרית אוויר","وسادة هوائية"],["Repel","הדיפה","صدّ"],["Soft Step","צעד רך","خطوة ناعمة"],["Gather Pain","איסוף כאב","جمع الألم"],["Pressure Nova","פיצוץ לחץ","انفجار الضغط"],["Paw prints knock enemies away and reflect incoming bullets.","טביעות הכפה הודפות אויבים ומחזירות קליעים.","تدفع آثار الكف الأعداء وتعكس الرصاص."],["Bomb Fruit","פרי הפצצה","فاكهة القنبلة"],["Bomb","פצצה","القنبلة"],["Fuse","פתיל","فتيل"],["Blast Jump","זינוק נפץ","قفزة انفجارية"],["Detonate","פיצוץ","تفجير"],["Grenade Fan","מניפת רימונים","مروحة القنابل"],["Carpet Blast","הפצצה","قصف شامل"],["Plant timed bombs. Detonate them together or rocket jump away.","הניחו פצצות מתוזמנות ופוצצו אותן יחד או זנקו בעזרת הפיצוץ.","ازرع قنابل مؤقتة وفجّرها معًا أو اقفز بقوة الانفجار."],["Chop Fruit","פרי החיתוך","فاكهة التقطيع"],["Chop","חיתוך","التقطيع"],["Blade Swarm","נחיל להבים","سرب الشفرات"],["Flying Fist","אגרוף מעופף","قبضة طائرة"],["Razor Slice","חיתוך חד","قطع حاد"],["Split Guard","מגן מפוצל","درع منقسم"],["Shatter","ניפוץ","تحطيم"],["Spinning blades orbit you and slice twice on their return.","להבים מסתובבים סביבכם וחותכים פעמיים כשהם חוזרים.","تدور الشفرات حولك وتقطع مرتين عند عودتها."],["Shadow Fruit","פרי הצל","فاكهة الظل"],["Shadow","צל","الظل"],["Ghost Walk","הליכת רפאים","مشي الأشباح"],["Shade Pit","בור צללים","حفرة الظل"],["Soul Link","קשר נשמות","رابط الأرواح"],["Night Draw","משיכת לילה","جذب الليل"],["Moonless","לילה ללא ירח","ليلة بلا قمر"],["Leave a shadow that echoes your next attack.","השאירו צל שיחזור על המתקפה הבאה שלכם.","اترك ظلًا يكرّر هجومك التالي."],["Magnet Fruit","פרי המגנט","فاكهة المغناطيس"],["Magnet","מגנט","المغناطيس"],["Iron Pull","משיכת ברזל","جذب الحديد"],["Scrap Spray","רסס מתכת","رذاذ الخردة"],["Static Chain","שרשרת חשמל","سلسلة كهربائية"],["Railgun","תותח מגנטי","مدفع مغناطيسي"],["Polar Reversal","היפוך קטבים","عكس الأقطاب"],["Pull metal rounds out of the air and fire them back as scrap.","משכו קליעי מתכת מהאוויר ושגרו אותם בחזרה כרסיסים.","اجذب الطلقات المعدنية من الهواء وأطلقها كشظايا."],["Soul Fruit","פרי הנשמה","فاكهة الروح"],["Soul","נשמה","الروح"],["Spirit Chain","שרשרת רוחות","سلسلة الأرواح"],["Soul Veil","מסך נשמות","حجاب الروح"],["Wisp","רוח תועה","طيف"],["Lantern Field","שדה פנסים","حقل الفوانيس"],["Last Rites","טקס אחרון","الطقوس الأخيرة"],["Drain souls to heal yourself. Wisps hunt marked enemies.","שאבו נשמות לריפוי. הרוחות צדות אויבים מסומנים.","امتص الأرواح للتعافي. تطارد الأطياف الأعداء المحددين."],["Bloom Fruit","פרי הפריחה","فاكهة الأزهار"],["Bloom","פריחה","الأزهار"],["Thorn Patch","שדה קוצים","حقل الشوك"],["Petal Spray","רסס עלי כותרת","رذاذ البتلات"],["Vine Snare","מלכודת גפנים","فخ الكروم"],["Root Chain","שרשרת שורשים","سلسلة الجذور"],["Full Bloom","פריחה מלאה","تفتّح كامل"],["Grow flowers that bloom into waves of thorns after a delay.","הצמיחו פרחים שמשחררים גלי קוצים אחרי זמן קצר.","أنبت أزهارًا تطلق موجات من الأشواك بعد قليل."],["Biscuit Fruit","פרי הביסקוויט","فاكهة البسكويت"],["Biscuit","ביסקוויט","البسكويت"],["Crust Guard","מגן פריך","درع القشرة"],["Cracker Shot","קליע קרקר","طلقة مقرمشة"],["Cookie Bomb","פצצת עוגייה","قنبلة البسكويت"],["Crumb Mine","מוקש פירורים","لغم الفتات"],["Bakery Blast","פיצוץ המאפייה","انفجار المخبز"],["Build biscuit sentries that shoot nearby opponents.","צרו שומרי ביסקוויט שיורים ביריבים קרובים.","أنشئ حرّاسًا من البسكويت يطلقون النار على الخصوم القريبين."],["Barrier Fruit","פרי המחסום","فاكهة الحاجز"],["Barrier","מחסום","الحاجز"],["Glass Shell","מעטפת זכוכית","غلاف زجاجي"],["Barrier Burst","פריצת מחסום","انفجار الحاجز"],["Mirror Beam","קרן מראה","شعاع المرآة"],["Crystal Bolt","קליע גביש","سهم بلوري"],["Sanctuary","מקלט","ملاذ"],["Raise moving walls that intercept shots and bash foes.","הקימו חומות נעות שחוסמות ירי והודפות אויבים.","ارفع جدرانًا متحركة تعترض الطلقات وتصدم الأعداء."],["Phoenix Fruit","פרי הפניקס","فاكهة العنقاء"],["Phoenix","פניקס","العنقاء"],["Renewal","התחדשות","تجدّد"],["Blue Chain","שרשרת כחולה","سلسلة زرقاء"],["Wing Sweep","מכת כנף","ضربة جناح"],["Feather Fan","מניפת נוצות","مروحة الريش"],["Rebirth","לידה מחדש","بعث"],["Healing wings restore nearby allies. Your ultimate grants a second wind.","הכנפיים מרפאות חברי צוות סמוכים. מתקפת העל מעניקה הזדמנות שנייה.","تشفي الأجنحة الحلفاء القريبين وتمنحك الضربة القاضية فرصة ثانية."],["Dragon Fruit","פרי הדרקון","فاكهة التنين"],["Dragon","דרקון","التنين"],["Claw Rush","הסתערות טפרים","اندفاع المخالب"],["Dragon Breath","נשימת דרקון","نَفَس التنين"],["Scale Spray","רסס קשקשים","رذاذ الحراشف"],["Fire Nest","קן אש","عش النار"],["Sky Tyrant","שליט השמיים","سيّد السماء"],["Breathe a sweeping cone of fire. Aerial dives scorch the ground.","נשפו אש בקשת רחבה. צלילות מהאוויר חורכות את הקרקע.","انفث النار بقوس واسع. تحرق الانقضاضات الجوية الأرض."],["Buddha Fruit","פרי הבודהה","فاكهة بوذا"],["Buddha","בודהה","بوذا"],["Golden Skin","עור זהב","جلد ذهبي"],["Palm Seal","חותם כף היד","ختم الكف"],["Sacred Ray","קרן קודש","شعاع مقدس"],["Gravity Chant","מזמור כבידה","ترنيمة الجاذبية"],["Enlightenment","הארה","تنوير"],["Heavy palms scale with your shield. Tower over nearby foes.","עוצמת מכות כף היד גדלה עם המגן. התרוממו מעל האויבים.","تقوى ضربات الكف مع قوة درعك. ارتفع فوق الأعداء."],["Wolf Fruit","פרי הזאב","فاكهة الذئب"],["Wolf","זאב","الذئب"],["Pounce","זינוק ציד","انقضاض"],["Howl Fang","ניב היללה","ناب العواء"],["Pack Link","קשר להקה","رابط القطيع"],["Claw Fan","מניפת טפרים","مروحة المخالب"],["Blood Moon","ירח דם","قمر الدم"],["Hunt with a spectral pack. Lunges hit marked prey harder.","צודו עם להקת רפאים. הזינוקים פוגעים חזק יותר בטרף מסומן.","اصطد مع قطيع شبحي. تلحق الانقضاضات ضررًا أكبر بالفريسة المحددة."],["Leopard Fruit","פרי הנמר","فاكهة النمر"],["Leopard","נמר","النمر"],["Ambush","מארב","كمين"],["Claw Flurry","מטח טפרים","وابل المخالب"],["Tail Cut","חיתוך זנב","قطع الذيل"],["Spot Chain","שרשרת כתמים","سلسلة البقع"],["Apex Hunt","ציד עליון","الصيد الأقصى"],["Chain rapid pounces between targets and tear through their armor.","זנקו במהירות ממטרה למטרה וקרעו את שריון האויב.","انقض بسرعة من هدف لآخر ومزّق الدروع."],["Mammoth Fruit","פרי הממותה","فاكهة الماموث"],["Mammoth","ממותה","الماموث"],["Stomp","רמיסה","دوس"],["Tusk Charge","הסתערות חטים","اندفاع الأنياب"],["Hide Armor","שריון עור","درع الجلد"],["Trunk Pull","משיכת חדק","سحب بالخرطوم"],["Ice Age","עידן הקרח","العصر الجليدي"],["Charge through crowds and send debris flying with each stomp.","הסתערו דרך קבוצות אויבים והעיפו שברים בכל רמיסה.","اخترق الحشود وانثر الحطام مع كل دوسة."],["Dinosaur Fruit","פרי הדינוזאור","فاكهة الديناصور"],["Dinosaur","דינוזאור","الديناصور"],["Jaw Rush","הסתערות לסתות","اندفاع الفك"],["Tail Slam","מכת זנב","ضربة الذيل"],["Tooth Fan","מניפת שיניים","مروحة الأسنان"],["Bone Bolt","קליע עצם","سهم عظمي"],["Extinction","הכחדה","انقراض"],["Bite wounded prey to heal. Tail sweeps stun enemies behind you.","נשכו טרף פצוע כדי להתרפא. מכת זנב מהממת אויבים מאחור.","عضّ الفريسة الجريحة للتعافي. تصعق ضربة الذيل الأعداء خلفك."],["Hydra Fruit","פרי ההידרה","فاكهة الهيدرا"],["Hydra","הידרה","الهيدرا"],["Fang Spray","רסס ניבים","رذاذ الأنياب"],["Serpent Link","קשר נחשים","رابط الأفاعي"],["Venom Pit","בור ארס","حفرة السم"],["Coil","כריכה","التفاف"],["Nine Heads","תשעה ראשים","تسعة رؤوس"],["Multiple serpent heads independently hunt nearby targets.","ראשי הנחש צדים מטרות סמוכות כל אחד בנפרד.","يصطاد كل رأس من رؤوس الأفعى الأهداف القريبة بشكل مستقل."]]
+originalText.push(...[["Fruit Vault", "כספת פירות", "خزنة الفواكه"], ["Gems", "אבני חן", "جواهر"], ["Abilities & mastery", "יכולות ושליטה", "القدرات والإتقان"], ["Equipped", "נבחר", "مجهّز"], ["Roll fruit", "הגרלת פרי", "اسحب فاكهة"], ["Earn 10 gems per survival wave. No stored duplicates.", "כל גל הישרדות מזכה ב־10 אבני חן. לא מקבלים פרי שכבר בכספת.", "تحصل على 10 جواهر لكل موجة بقاء. لن تسحب فاكهة موجودة في الخزنة."], ["Previous unlocks", "פירות מגרסה קודמת", "فواكه من الإصدار السابق"], ["All fruits discovered", "כל הפירות התגלו", "اكتشفت كل الفواكه"], ["Skip animation", "דילוג על ההנפשה", "تخطّ الحركة"], ["Keep in vault", "שמירה בכספת", "احتفظ بها في الخزنة"], ["Vault full. Pick a fruit to replace.", "הכספת מלאה. בחרו פרי להחלפה.", "الخزنة ممتلئة. اختر فاكهة لاستبدالها."], ["Discard result", "ויתור על הפרי", "تخلّ عن الفاكهة"], ["Replace", "החלפה", "استبدال"], ["Cancel", "ביטול", "إلغاء"], ["Races", "גזעים", "الأعراق"], ["Human", "אדם", "بشري"], ["Sharkman", "איש כריש", "رجل القرش"], ["Angel", "מלאך", "ملاك"], ["Demon", "שד", "شيطان"], ["Giant", "ענק", "عملاق"], ["+12% weapon power", "תוספת 12% לעוצמת הנשק", "قوة السلاح ‎+12٪"], ["+16% movement speed", "תוספת 16% למהירות", "سرعة الحركة ‎+16٪"], ["+2 HP per second", "תוספת 2 חיים בשנייה", "استعادة نقطتي صحة كل ثانية"], ["+15% fruit damage", "תוספת 15% לנזק הפרי", "ضرر الفاكهة ‎+15٪"], ["+35% maximum health", "תוספת 35% לחיים המרביים", "الصحة القصوى ‎+35٪"], ["Conqueror’s Haki", "האקי הכובש", "هاكي الملك"], ["Roll in the Fruit Vault", "הגרילו בכספת הפירות", "اسحب من خزنة الفواكه"], ["Choose a fruit in the vault before battle. Chests contain gear.", "בחרו פרי בכספת לפני הקרב. תיבות מכילות ציוד.", "اختر فاكهة من الخزنة قبل القتال. تحتوي الصناديق على عتاد."], ["40 captains • Offline bots. Stay in the ring. All moves of your equipped fruit are ready.", "40 קפטנים מול בוטים. הישארו במעגל. כל יכולות הפרי הנבחר זמינות.", "40 قبطانًا ضد خصوم آليين. ابق داخل الدائرة. كل مهارات فاكهتك المجهّزة متاحة."]])
 let language,translation,matchLabel
 function applyLanguage(){
  language=Object.hasOwn(locales,d.language)?d.language:defaultLanguage()
@@ -131,12 +139,14 @@ function save(){try{localStorage.grandSeas3=JSON.stringify(d)}catch{toast('Stora
 function toast(s){s=tr(s);clearTimeout(tid);$('toast').innerHTML=s?'<div style="padding:8px 16px">'+s+'</div>':'';tid=setTimeout(()=>toastClear(),1800)}
 function toastClear(){$('toast').innerHTML=''}
 const pool={units:[],shots:[],particles:[]},take=(k,o)=>Object.assign(pool[k].pop()||{},o),recycle=(k,a)=>{let i=0;for(let e of a)if(e.life>0)a[i++]=e;else pool[k].push(e);a.length=i};
-function unit(x,y,kind,team,hp,speed,power){return take('units',{gun:0,revive:0,toxin:null,room:null,shade:null,burnArt:0,turn:0,route:0,slot:0,nick:"",x,y,kind,team,hp,max:hp,speed,power,life:1,r:12,a:0,cd:0,inv:0,stun:0,burn:0,slow:0,mark:0,armor:0,iron:0,sense:0,evade:0,boost:0,dash:0,slash:0,flash:0,walk:0,energy:100,cap:100,cool:Array(9).fill(0),fruit:-1,form:0,full:0,weapon:0,target:null,focus:null,wind:0,boss:0,elite:false,source:null,heal:0,ai:0,side:pick([-1,1]),shield:0,echo:0,blink:0,move:0,msg:0,skill:0,da:0})}
+function unit(x,y,kind,team,hp,speed,power){return take('units',{race:null,gun:0,revive:0,toxin:null,room:null,shade:null,burnArt:0,turn:0,route:0,slot:0,nick:"",x,y,kind,team,hp,max:hp,speed,power,life:1,r:12,a:0,cd:0,inv:0,stun:0,burn:0,slow:0,mark:0,armor:0,iron:0,sense:0,evade:0,boost:0,dash:0,slash:0,flash:0,walk:0,energy:100,cap:100,cool:Array(9).fill(0),fruit:-1,form:0,full:0,weapon:0,target:null,focus:null,wind:0,boss:0,elite:false,source:null,heal:0,ai:0,side:pick([-1,1]),shield:0,echo:0,blink:0,move:0,msg:0,skill:0,da:0})}
 d.size??=100;
 function start(br=false,duo=false,sandbox=false){
  unlock();clearInput();let p=unit(0,0,'captain',0,120,165,16);
- g={p,magic:[],br,duo,sandbox,offers:[],units:[p],shots:[],particles:[],drops:[],props:[],wave:0,left:0,next:1,spawn:0,time:0,level:1,xp:0,need:36,points:0,build:Array(8).fill(0),tree:{},tokens:0,kills:0,damage:0,gold:0,zone:1280,drop:16,shake:0,stop:0,flash:0,theme:0,queue:0,bonus:0,over:false,bag:[],pending:0};
- if(sandbox){p.fruit=d.fruit;g.wave=1;terrain();g.props=g.props.filter(b=>hypot(b.x,b.y)>300)}else if(br)royale();else{p.fruit=d.fruit;terrain();wave();for(let side of [-1,1]){enemy();let u=g.units.at(-1);u.x=side*172;u.y=-32;u.kind='raider';g.left--}g.props=g.props.filter(b=>abs(b.x)>215||abs(b.y)>65);g.spawn=1.25}
+ g={p,magic:[],br,duo,sandbox,units:[p],shots:[],particles:[],drops:[],props:[],wave:0,left:0,next:1,spawn:0,time:0,level:1,xp:0,need:36,points:0,build:Array(8).fill(0),tree:{},tokens:0,kills:0,damage:0,gold:0,zone:1280,drop:16,shake:0,stop:0,flash:0,theme:0,queue:0,bonus:0,over:false,bag:[],pending:0};
+ p.race=d.race;p.fruit=d.fruit;
+ if(sandbox){g.wave=1;terrain();g.props=g.props.filter(b=>hypot(b.x,b.y)>300)}else if(br)royale();else{terrain();wave();for(let side of [-1,1]){enemy();let u=g.units.at(-1);u.x=side*172;u.y=-32;u.kind='raider';g.left--}g.props=g.props.filter(b=>abs(b.x)>215||abs(b.y)>65);g.spawn=1.25}
+ if(p.race===4){p.max*=1.35;p.hp=p.max}
  if(sandbox){g.left=0;g.units=[p];g.freeEnergy=true;g.noCD=false;p.energy=100; sandboxMenu()}else loadout()
 }
 function play(){ui.style.setProperty("--size",d.size/100);save();clearInput();screenName='play';ui.innerHTML='<div class=ctrl>'+btn('☰ Pause',"page('Pause')")+' '+(g.sandbox?btn('⚙ Sandbox','sandboxMenu()'):'')+' '+(!g.br?btn('✦ Stats '+g.points,"page('Skill Tree')"):'')+'</div>';ui.innerHTML+='<button hidden id="openChestBtn" class="gold" onclick="openBox()">▣ Open chest'+(mobile?'':' · G')+'</button>';if(mobile)touch();localize(ui)}
@@ -169,18 +179,18 @@ function hit(v,u,n,k=0,status='',pierce=false){
  if(k)move(v,by(u,v),k*(v.boss?.14:1));if(hero)impact(3);
  if(v.hp<=0&&v.revive>g.time){v.revive=0;v.hp=v.max*.33;v.inv=1;effect('text',v.x,v.y,'#76ffff',1,.8,0,'REBIRTH')}
  if(v.hp<=0){v.life=0;if(v.toxin&&v.burn){for(let z of g.units)if(z.life&&z.team===v.team&&dist(z,v)<118){z.burn=3;z.source=v.toxin;z.burnArt=15;z.toxin=v.toxin}}sparks(v,'#ffb75a',20);if(u===p){g.kills++;sound(140,.1);if(g.br)quest(4);else quest(0);if(d.wear[4])effect('ring',v.x,v.y,tint(4),44)}
- if(!g.br&&!hero){gain(v.boss?120:v.elite?42:10,v.boss?70:v.elite?16:3);if(v.boss){impact(12);quest(5);effect('crack',v.x,v.y,'#ffd66c',260,1)}if(v.boss||random()<.03)drop(v.x,v.y,'fruit');if(v.elite||v.boss||random()<.13)drop(v.x,v.y,v.boss||v.elite?'chest':pick(['heal','gear','gear','buff','buff','buff','gear','chest']),v.boss?4:0)}
- else if(!hero){if(random()<.03)drop(v.x,v.y,'fruit');drop(v.x,v.y,pick(['heal','buff','gear','gear','gear','buff','chest']))}}
+ if(!g.br&&!hero){gain(v.boss?120:v.elite?42:10,v.boss?70:v.elite?16:3);if(v.boss){impact(12);quest(5);effect('crack',v.x,v.y,'#ffd66c',260,1)}if(v.elite||v.boss||random()<.13)drop(v.x,v.y,v.boss||v.elite?'chest':pick(['heal','gear','gear','buff','buff','buff','gear','chest']),v.boss?4:0)}
+ else if(!hero){drop(v.x,v.y,pick(['heal','buff','gear','gear','gear','buff','chest']))}}
 }
 function shot(u,a,n,col,speed=410,r=5,status='',type='bolt',range=510){g.shots.push(take('shots',{x:u.x,y:u.y,u,a,n,col,speed,r,status,type,life:range/speed,seen:[],fruitArt:-1,trail:0,turned:false}))}
-function area(u,x,y,r,n,col,status='',k=14,type='ring'){effect(type,x,y,col,r,.44);for(let v of g.units)if(v.team!==u.team&&v.life&&hypot(v.x-x,v.y-y)<r+v.r)hit(v,u,n,k,status,true);for(let b of g.props)if(b.life&&hypot(b.x-x,b.y-y)<r)breakProp(b,n)}
+function area(u,x,y,r,n,col,status='',k=14,type='ring'){effect(type,x,y,col,r,type==='will'?.86:.44);for(let v of g.units)if(v.team!==u.team&&v.life&&hypot(v.x-x,v.y-y)<r+v.r)hit(v,u,n,k,status,true);for(let b of g.props)if(b.life&&hypot(b.x-x,b.y-y)<r)breakProp(b,n)}
 function fire(u,i){
  if(i<2){
  if(u.gun===3){if(i===1&&u!==g.p)return;i=0}
  else if(i===0){if(u!==g.p)return;i=1}
  }
  if(!u.life||u.cool[i]>0||u.stun)return;
- let player=u===g.p,a=u.a,b=player?g.build:Array(8).fill(0),n=u.power+u.weapon;
+ let player=u===g.p,a=u.a,b=player?g.build:Array(8).fill(0),n=(u.power+u.weapon)*(u.race===0?1.12:1);
  if(i<2){
  u.cool[i]=i?guns[u.gun].delay/(1.4*(1+b[3]*.04+(player&&has(3,1)?.24:0))):(player?.4:1.1);if(player)sound(i?510:230,.09);
  if(i){let w=guns[u.gun];for(let offset of w.angles)shot(u,a+offset,n*w.damage*(1+b[0]*.055)*(u.iron?1.24:1)*(u.echo?1.2:1),w.color,w.speed,5,'',u.gun===2?'pierce':'bolt',w.range+(player&&has(0,1)?85:0))}else{
@@ -259,7 +269,7 @@ function spiritual(u,i){let own=u===g.p;u.cool[7]=i===0?30:g.br?14:9;let r=own&&
  if(i===0){area(u,u.x,u.y,r,(g.br?26:56)*(1+(own?(g.build[4]+(has(2,1)?4:0))*.14:0)),'#f6254e','haki',35,'will');if(own&&spNode(i,1))u.echo=6;if(own&&spNode(i,2))area(u,u.x,u.y,r*1.32,45,'#ff2141','haki',22,'will')}
  if(i===1){u.iron=own&&spNode(i,0)?7:5;if(own&&spNode(i,1))u.shield+=25;effect('ring',u.x,u.y,'#8157d8',80)}
  if(i===2){u.sense=own&&spNode(i,0)?9:6;u.evade=own&&spNode(i,2)?3:own&&spNode(i,1)?1:0;effect('ring',u.x,u.y,'#74faff',260)}
- if(own){quest(2);if(!g.br)d.sp[i]++;impact(7);sound(83,.45);toast(spirits[i])}
+ if(own){quest(2);if(!g.br&&!g.sandbox)d.sp[i]++;if(i===0){impact(4);sound(62,.58,false,'sine');sound(104,.26,false,'triangle',.07)}else{impact(7);sound(83,.45)};toast(spirits[i])}
 }
 const traits=[
 'Fireballs leave burning ground. Dash paints a trail. Your ultimate rains fire.',
@@ -564,7 +574,7 @@ function openBox(){
  if(screenName!=='play'||!g.p.life)return
  let o=nearbyBox();if(!o)return
  loot(g.p,o);effect('ring',o.x,o.y,'#ffd277',60,.45)
- if(g.queue||g.offers.length)nextDecision()
+ if(g.queue)nextDecision()
 }
 function finale(win){
  g.endedAt=T;toastClear()
@@ -594,6 +604,7 @@ function cast(u,j){
  let i=u.fruit,own=u===g.p;if(i<0){if(own)toast('Find a fruit first');return false}
  let f=F[i],m=g.br?600:mastery(i);if(m<unlocks[j]){toast('Requires mastery '+unlocks[j]);return false}
  let a=u.a,col=f.col,code=+f.code[j],ult=j===4,awake=own&&node(i,3),n=(g.br?[17,19,23,26,41]:[36,43,51,63,142])[j]*(1+(own?g.build[5]*.09:0)+(g.br?0:m/750)+(awake?.35:0)+(own&&node(i,1)?.2:0)+(own&&has(1,1)?.25:0)),r=(ult?195:100)*(own&&node(i,0)?1.25:1),s=f.status;
+ if(u.race===3)n*=1.15;
  u.cool[j+2]=max(6.5,([1.4,3,5,7,18][j]-2)*(g.br?1.45:1)*(own&&node(i,2)?.78:1)/(i===0&&j===1?1.15:1));
  if(own){if(!g.br&&!g.sandbox)d.master[i]=(d.master[i]||0)+3+j;sound(190+i*11+j*52,.22);impact(ult?11:3);if(ult){toast(f.names[j]);g.flash=.32}if(d.wear[2])sparks(u,tint(2))}
  if(awake){u.echo=4;effect('sigil',u.x,u.y,col,89,.55,a,i)}if(i>=27){u.form=ult?11:max(4,u.form);u.full=ult?11:(u.full||0);if(i===27)u.hp=min(u.max,u.hp+(ult?45:8))}
@@ -634,18 +645,8 @@ function upgrade(){
  ;[440,554,659,880].forEach((f,i)=>sound(f,.32,false,'triangle',i*.08))
  choice('Level '+lv+' reached','Choose a bonus',a.map((k,i)=>card(i,inks[k],badges[k],stats[k].replace('-',' '),perks[k],'+3  •  '+g.build[k]+' → '+(g.build[k]+3),'choose('+k+')')).join(''))
 }
-function choose(i){let lv=g.level-g.queue+1;g.build[i]+=3;g.queue--;if(lv===5)g.offers.unshift({id:rollFruit(g.p.fruit),from:'Level 5 reward'});nextDecision()}
-function nextDecision(){if(g.offers.length)offer();else if(g.queue)upgrade();else play()}
-function rollFruit(exclude=-1){
- let n=random()*100,t=[18,38,60,78,92,100].findIndex(v=>n<v)
- return pick(F.map((f,i)=>f.t===t&&i!==exclude?i:-1).filter(i=>i>=0))
-}
-function offer(){
- let {id,from}=g.offers[0];sound(970,.39)
- choice('Keep or replace?',from,[g.p.fruit,id].map((v,i)=>{
- let f=F[v];return card(i,colors[f.t],icon(v+10),f.name,rar[f.t]+' • '+f.cat+'<br>'+f.pass+' +'+f.pct+'%',i?'Replace fruit':'Keep current','decide('+i+')')}).join(''));icons()
-}
-function decide(swap){let {id}=g.offers.shift();if(swap){d.master[id]??=0;d.fruit=g.p.fruit=id;g.bag.push(id);g.p.form=g.p.full=0;save()}nextDecision()}
+function choose(i){g.build[i]+=3;g.queue--;nextDecision()}
+function nextDecision(){if(g.queue)upgrade();else play()}
 const names='Rook Kestrel Tidefang Coral Flint Reef Sparrow Wren Riptide Nori Talon Vesper Finn Cleo Brine Juno Pike Echo Raven Pearl Dagger Gale Nova Luna Ash Marlin Mako Anchor Koa Jet Dusk Onyx Hazel Crow Otter Finley Blaze Sage CaptainRay'.split(' ')
 function bot(u,dt){
  if(u.ai<=0){u.ai=.22;u.target=nearest(u);u.focus=g.drops.filter(o=>o.life&&dist(o,u)<185&&(o.type!=='heal'||u.hp<125)).sort((a,b)=>dist(u,a)-dist(u,b))[0]}
@@ -674,12 +675,12 @@ function releaseWeapon(p){
  if(p.gun===3){
   fire(p,0)
   if(q<.33)return
-  shot(p,a,(p.power+p.weapon)*(1+g.build[0]*.055)*2*q,'#73fff3',540,18,'','crescent',180+265*q)
+  shot(p,a,(p.power+p.weapon)*(p.race===0?1.12:1)*(1+g.build[0]*.055)*2*q,'#73fff3',540,18,'','crescent',180+265*q)
   return
  }
  if(p.gun!==2)return fire(p,1)
  let w=guns[2],L=w.range+(has(0,1)?85:0),dx=cos(a),dy=sin(a)
- let n=(p.power+p.weapon)*w.damage*(1+g.build[0]*.055)*(p.iron?1.24:1)*(p.echo?1.2:1)*(.7+q*1.35)
+ let n=(p.power+p.weapon)*(p.race===0?1.12:1)*w.damage*(1+g.build[0]*.055)*(p.iron?1.24:1)*(p.echo?1.2:1)*(.7+q*1.35)
  p.cool[1]=(.58+.35*q)/(1+g.build[3]*.04+(has(3,1)?.24:0))
  function along(v){
   let x=v.x-p.x,y=v.y-p.y,b=x*dx+y*dy,h=(v.r+5)**2-(x*dy-y*dx)**2
@@ -774,26 +775,19 @@ function touch(){let p=g.p
 }
 function settings(){
  let rows=['music','sound','fx','shake','size'].map((v,i)=>'<label class="setting"><span>'+['♫  Music','◖  Sound effects','✦  Ability effects','≈  Screen shake','✥  Control size'][i]+'</span><output>'+d[v]+'%</output><input aria-label="'+v+'" type=range min="'+(i===4?82:0)+'" max="'+(i===4?110:100)+'" value="'+d[v]+'" oninput="d.'+v+'=+this.value;this.previousElementSibling.textContent=this.value+\'%\';save()"></label>').join('')
- return languageSettings()+'<h3>Sound & display</h3><div class="settingsGrid">'+rows+'</div><div class="box hints"><h3>Touch controls</h3>Left stick moves. Tideblade and Long rifle fire on release. Hold to charge. Other guns fire continuously. Drag a skill to aim and release to cast. Tap to target the nearest enemy.<p>Fruit mastery unlocks skills. Tap Open near a chest or press G. Fruit chance 15%. Level 5 guarantees a choice in survival.</p></div><details '+(mobile?'':'open')+'><summary>Keyboard & mouse</summary><div class=grid>'+actions.map((a,i)=>btn(a+' · '+keyName(i),'bind('+i+',this)')).join('')+'</div>'+btn('Reset controls','d.bind=defaults.slice();page(tabs[7])')+'</details>'
+ return languageSettings()+'<h3>Sound & display</h3><div class="settingsGrid">'+rows+'</div><div class="box hints"><h3>Touch controls</h3>Left stick moves. Tideblade and Long rifle fire on release. Hold to charge. Other guns fire continuously. Drag a skill to aim and release to cast. Tap to target the nearest enemy.<p>Choose a fruit in the vault before battle. Chests contain gear.</p></div><details '+(mobile?'':'open')+'><summary>Keyboard & mouse</summary><div class=grid>'+actions.map((a,i)=>btn(a+' · '+keyName(i),'bind('+i+',this)')).join('')+'</div>'+btn('Reset controls','d.bind=defaults.slice();page(tabs[7])')+'</details>'
 }
 
 function terrain(){for(let i=0;i<112;i++){let o=spot();if(hypot(o.x,o.y)>110&&!g.props.some(v=>dist(v,o)<65))g.props.push({...o,r:16,life:60,type:i%4})}for(let i=0;i<9;i++){let o=spot();drop(o.x,o.y,i<2?'heal':'chest')}drop(85,42,'chest')}
-function drop(x,y,type,base=0){let tier=max(base,min(5,floor(-Math.log(random())*1.12))),id=pick(F.map((f,i)=>f.t===tier?i:-1).filter(i=>i>=0));g.drops.push({x,y,type,tier,id,life:1,age:0});if(tier>=2&&dist(g.p,{x,y})<380)sound(930,.28)}
-function breakProp(b,n){b.life=max(0,b.life-n);if(!b.life){sparks(b,'#ffcb77');if(random()<.10)drop(b.x,b.y,'fruit');else drop(b.x,b.y,pick(['heal','gear','gear','buff','buff','buff','gear']))}}
+function drop(x,y,type,base=0){let tier=max(base,min(5,floor(-Math.log(random())*1.12)));g.drops.push({x,y,type,tier,life:1,age:0});if(tier>=2&&dist(g.p,{x,y})<380)sound(930,.28)}
+function breakProp(b,n){b.life=max(0,b.life-n);if(!b.life){sparks(b,'#ffcb77');drop(b.x,b.y,pick(['heal','gear','gear','buff','buff','buff','gear']))}}
 function loot(u,o){
  let own=u===g.p;o.life=0;let t=o.type,k=o.tier,msg=rar[k]+' ';
  if(t==='heal'){u.hp=min(u.max,u.hp+45);msg='+45 HP'}
  if(t==='buff'){u.boost=11;msg='Power surge • 11s'}
  if(t==='gear'){u.weapon=max(u.weapon,3+k*(g.br?1:2));u.armor=max(u.armor,.06+k*.035);msg+='weapon & armor';if(own)g.gear=max(g.gear||0,k+1)}
- if(t==='chest'||t==='fruit'){
- if(own&&t==='chest')quest(3);msg='Treasure opened'
- if(t==='fruit'||random()<(o.crate?.10:.15)){
- let id=rollFruit(u.fruit);msg=rar[F[id].t]+' • '+F[id].name
- if(g.sandbox)msg='Practice fruit';else if(!g.br)g.offers.push({id,from:t==='fruit'?'Fruit drop':o.crate?'Crate':'Treasure chest'})
- else if(u.fruit<0||F[id].t>=F[u.fruit].t)u.fruit=id;else msg='Kept higher rarity fruit'
- sparks(u,F[id].col,26);effect('ring',u.x,u.y,F[id].col,92)
- }else drop(o.x+22,o.y,'gear',k)
- if(random()<.18)drop(o.x-22,o.y,'heal');if(!g.br)gain(8,18)}
+ if(t==='chest'){if(own)quest(3);msg='Treasure opened'
+ drop(o.x+22,o.y,'gear',k);if(random()<.18)drop(o.x-22,o.y,'heal');if(own&&!g.br)gain(8,18)}
  if(own){toast(msg);sound(675,.14);sparks(u,colors[k])}
 }
 function royale(){
@@ -808,9 +802,9 @@ function tick(dt){
  let p=g.p,B=g.build;g.time+=dt;if(g.sandbox){if(g.freeEnergy)p.energy=p.cap;if(g.noCD)p.cool.fill(0)}g.shake=max(0,g.shake-32*dt);g.flash=max(0,g.flash-dt);
  if(g.br){g.zone=max(0,1280-max(0,g.time-12)*8);if(g.time>g.drop){g.drop+=22;let o=spot(g.zone*.65);drop(o.x,o.y,'chest',4);toast('Supply drop • gold star')}}
  else if(g.left&&g.units.length<85&&(g.spawn-=dt)<=0){enemy();g.left--;g.spawn=max(.13,.8-g.wave*.045)}
- else if(!g.sandbox&&!g.left&&g.units.length===1){if(!g.next){g.next=3;quest(1);d.xp+=45;p.hp=min(p.max,p.hp+22);toast('Wave clear • +22 HP')}if((g.next-=dt)<=0)wave()}
+ else if(!g.sandbox&&!g.left&&g.units.length===1){if(!g.next){g.next=3;quest(1);d.xp+=45;d.gems+=10;save();p.hp=min(p.max,p.hp+22);toast('Wave clear • +22 HP • +10 Gems')}if((g.next-=dt)<=0)wave()}
  let f=F[p.fruit],pass=i=>!g.br&&f&&p.fruit%7===i?f.pct/100:0;
- p.max=((g.br?165:120)+B[1]*14)*(1+pass(1));p.cap=100+B[2]*6;p.armor=(g.gear?.06+(g.gear-1)*.035:0)+B[2]*.045+pass(4)+(has(4,1)?.3:0);p.speed=(165+B[3]*5)*(1+pass(3))*(p.gun===3?1.2:1);p.power=16*(1+pass(0))+(has(0,2)?10:0);if(p.life)p.hp=min(p.max,p.hp+dt*(B[6]*.46+pass(5)*13+(has(4,2)?4:0)));
+ p.max=((g.br?165:120)+B[1]*14)*(1+pass(1))*(p.race===4?1.35:1);p.cap=100+B[2]*6;p.armor=(g.gear?.06+(g.gear-1)*.035:0)+B[2]*.045+pass(4)+(has(4,1)?.3:0);p.speed=(165+B[3]*5)*(1+pass(3))*(p.gun===3?1.2:1)*(p.race===1?1.16:1);p.power=16*(1+pass(0))+(has(0,2)?10:0);if(p.life)p.hp=min(p.max,p.hp+dt*((p.race===2?2:0)+B[6]*.46+pass(5)*13+(has(4,2)?4:0)));
  for(let u of g.units){
  if(!u.life)continue;
  for(let key of ['inv','stun','burn','slow','mark','iron','sense','boost','dash','slash','flash','form','full','cd','ai','echo','blink','msg'])if(u[key]>0)u[key]=max(0,u[key]-dt);
@@ -845,7 +839,7 @@ function tick(dt){
  if(!p.life&&(!g.duo||!g.units.some(v=>v.life&&v.team===0)))return finish(false);
  if(g.br&&!g.units.some(v=>v.life&&v.team!==0))return finish(true);
  let alive=[];for(let v of g.units)if(v.life)alive.push(v);else if(v!==p&&!g.magic.some(o=>o.u===v)&&!g.shots.some(s=>s.u===v)&&!g.units.some(o=>o.source===v&&o.burn))pool.units.push(v);g.units=alive;
- if(g.queue||g.offers.length)nextDecision()
+ if(g.queue)nextDecision()
 }
 function finish(win){if(g.sandbox){sandboxMenu();return;}g.over=true;let a=[g.wave,g.kills,floor(g.damage),floor(g.time)];if(!g.br)d.records=a.map((v,i)=>max(v,d.records[i]));else{if(win)quest(7);d.xp+=50+g.kills*35+(win?300:0)}
  d.runs.unshift([g.br?g.duo?'Duo':'Solo':'Survival',...a,win]);d.runs.length=min(80,d.runs.length);save();screenName=win?'Victory':'Defeat';clearInput();sound(win?780:110,.8);finale(win)}
@@ -934,17 +928,93 @@ function avatar(u,x,y){
  for(let d of [-1,1]){c.save();c.scale(1,d);cel('M7 10L20 5L13 5Z','#fffdec',ink);c.restore()}
  c.restore()
 }
+function regalia(i,front){
+ let ink='#101629',gold='#ffce64',ice='#d6ffff',garnet='#ab234a'
+ if(!front){
+ for(let d of [-1,1]){
+ ctx.save();ctx.scale(d,1)
+ if(i===2){
+ for(let j=0;j<4;j++){let y=-16+4*j,X=19-j*2;poly('#6ea3cf',4,-2,X,y,X-4,y+8,5,5);poly(j%2?'#d6f8ff':'white',4,0,X,y,X-4,y+6,6,3)}
+ }else if(i===3){poly(ink,3,0,10,-10,17,-12,14,-7,18,4,11,1,7,5);poly(garnet,6,0,11,-8,16,-11,13,-6,16,2,11,-1,8,4)}
+ else if(i===4){poly('#532c44',2,-5,8,-3,11,8,1,6);rect(6,-4,5,8,ink);rect(7,-3,3,6,'#bf896a')}
+ else if(i===0){poly('#932947',1,-2,7,-2,9,7,2,3)}
+ ctx.restore()
+ }
+ if(i===1){poly('#156090',-4,2,-15,-6,-14,2,-19,7,-12,6,-5,4);poly('#62ebe8',-4,1,-14,-5,-12,2,-17,6,-12,5)}
+ return
+ }
+ if(i===0){
+ rect(-7,-4,14,2,'#cd3945');rect(-7,-4,4,1,gold);rect(4,-4,3,1,gold);rect(-2,-2,4,3,'#fff3c3')
+ }else{
+ rect(-5,-13,10,5,ink)
+ for(let d of [-1,1]){
+ ctx.save();ctx.scale(d,1)
+ if(i===1){
+ poly('#1f70a5',4,-9,11,-13,7,-7,11,-6,5,-4)
+ poly('#a3fffb',4,-9,10,-12,5,-7)
+ rect(3,-3,5,3,'#114167');rect(4,-3,4,1,ice)
+ }else if(i===2){
+ rect(3,-4,4,3,gold);rect(4,-4,4,2,'white');rect(2,-2,1,5,gold)
+ }else if(i===3){
+ poly('#ffd38c',3,-10,6,-12,9,-19,9,-11,5,-8)
+ poly('#73203a',1,-4,8,-7,6,1,1,4);rect(2,-2,3,1,'#ff6b43')
+ }else{
+ rect(4,-5,6,5,ink);rect(4,-5,5,3,'#9271c1');rect(4,-3,6,1,gold)
+ poly('#f9ead1',4,-11,10,-11,12,-16,12,-9,4,-8)
+ }
+ ctx.restore()
+ }
+ if(i===1){poly('#3289b9',-6,-9,-2,-19,4,-10);poly(ice,-3,-12,-2,-18,0,-13);rect(-3,-5,8,1,ice);rect(-2,-2,4,3,'#275379')}
+ if(i===2){rect(-5,-12,10,3,'#ffe0a1');rect(-6,-10,2,5,'#fcde99');rect(-5,-17,10,1,gold);rect(-5,-15,10,1,gold);rect(-6,-16,1,1,gold);rect(5,-16,1,1,gold)}
+ if(i===3){rect(-5,-11,10,2,'#6e1835');rect(-1,-7,2,1,'#ffda64');rect(4,-7,2,1,'#ffda64');rect(-2,-2,4,3,ink);rect(-1,-2,2,2,'#ff6346')}
+ if(i===4){rect(-6,-12,12,3,'#79658c');rect(-6,-10,12,1,gold);rect(0,-14,2,7,gold);poly('#794235',-4,-5,5,-5,2,1,-3,-1);rect(-4,1,9,2,gold)}
+ }
+}
+function conquer(e,k){
+ const {x,y,r}=e,p=1-(1-k)**4,fade=1-k*k
+ c.save();c.translate(x,y)
+ let rad=r*p
+ c.globalAlpha=fade
+ let veil=c.createRadialGradient(0,0,0,0,0,max(1,rad))
+ veil.addColorStop(0,'#16082112');veil.addColorStop(.74,'#2302186b');veil.addColorStop(1,'#ff1f4312')
+ circ(0,0,rad,veil)
+ for(let j=0;j<3;j++){
+ let h=max(0,k-j*.095),R=r*(1-(1-h)**4)
+ if(h>0){circ(0,0,R,j?'#ff395b':'#200413',max(.2,(1-h)**3*(j?4:13)));circ(0,0,R+1,'#ffc1a4',1.3*(1-k))}
+ }
+ for(let j=0;j<9;j++){
+ c.save();c.rotate(j*TAU/9+.12*sin(5*j)+k*.18)
+ let L=rad*(.83+.17*cos(j*12)),w=sin(Math.PI*k**.63)*(.78+.2*sin(j))
+ c.scale(L/160,w)
+ c.translate(0,5*sin(k*8+j))
+ cel('M7 0L49 -8L65 3L93 -15L91 -6L158 -23L84 4L85 -4L61 12L45 0Z','#110814','#f41e45',2.2)
+ cel('M44 -3L64 7L90 -10L63 4Z','#ffefe2')
+ if(j%2===0)cel('M64 6L82 26L102 21L120 41L100 25L78 30Z','#210315','#ff2946',1.6)
+ c.restore()
+ }
+ for(let j=0;j<32;j++){
+ let b=j*2.4,L=rad*(.6+.47*sin(7*j))
+ line(L*cos(b),L*sin(b),(L+13*(1-k))*cos(b),(L+13*(1-k))*sin(b),j%2?'#ffd6b8':'#b80d38',1.6)
+ }
+ c.restore()
+}
+
 function sprite(u,x,y,z,col){
  if(u.form&&u.fruit>=27){avatar(u,x,y);return}
  ctx.save();ctx.translate(floor(x),floor(y));ctx.scale((cos(u.a)<0?-1:1)*z,z);
  let black='#182032',gold='#fbd16a',skin=u.kind==='captain'?'#ffbf83':'#ede1b9',step=Math.round(sin(u.walk)*1.6),beast=u.form&&u.fruit>=27;
+ if(u.race!=null){
+ if(u.race===4)ctx.scale(1.22,1.22)
+ if(!u.flash&&!(g&&u===g.p&&d.wear[0]))col=['#17639a','#24bcb6','#e2e6ff','#9d2043','#684686'][u.race]
+ skin=['#ffbf83','#62caea','#ffdcac','#dd867c','#d59b69'][u.race];regalia(u.race,false)
+ }
  if(beast){if(u.full)ctx.scale(1.4,1.4);let f=F[u.fruit];col=f.col;for(let i of [-1,1]){let t=sin(T*9)*3;poly(col,i*3,0,i*14,-10+t,i*12,0,i*15,3,i*4,5);rect(i*6,-11,3,6,gold)}}
  rect(-5,2+step,4,6,black);rect(1,2-step,4,6,black);rect(-6,6+step,5,2,'#582e25');rect(1,6-step,5,2,'#582e25');
  rect(-6,-3,12,8,black);rect(-5,-3,10,7,col);rect(-2,-3,4,6,'#fff0ba');rect(-6,1,12,2,'#723129');rect(0,1,2,2,gold);rect(-7,-2,3,5,col);rect(-7,2,3,2,skin);
  rect(-5,-10,11,8,black);rect(-3,-9,9,6,skin);rect(-1,-7,2,2,black);rect(4,-7,2,2,black);rect(-5,-9,2,6,'#63372e');
  if(beast){let m=u.fruit-27;rect(-6,-12,12,4,col);for(let j of [-1,1]){poly(col,0,-10,j*7,-16-m%3,j*5,-7);rect(j*3,-7,2,2,'#fff799')}if(m===7)for(let j of [-1,1]){rect(j*9-2,-11,5,7,col);rect(j*9,-9,2,2,black)}if(m===5)rect(4,-5,3,10,col)}else if(u.kind==='captain'||u.boss){rect(-8,-11,16,3,black);rect(-5,-14,10,4,black);rect(-8,-12,2,2,gold);rect(6,-12,2,2,gold);rect(-5,-10,11,2,col);rect(-1,-13,3,3,'#fff2ca');if(u.boss)for(let i=-1;i<2;i++)rect(i*4,-17,2,5,gold)}
  else{rect(-6,-11,12,3,col);rect(-4,-13,8,2,col);rect(-8,-9,4,2,col);if(u.kind==='hound'){rect(-5,-15,2,5,black);rect(3,-15,2,5,black);rect(3,-5,5,3,'#936343')}}
- ctx.translate(5,0);ctx.rotate((cos(u.a)<0?Math.PI-u.a:u.a)+(u.slash?u.slash*9-1:0));rect(0,-1,5,3,skin);
+ if(u.race!=null)regalia(u.race,true);ctx.translate(5,0);ctx.rotate((cos(u.a)<0?Math.PI-u.a:u.a)+(u.slash?u.slash*9-1:0));rect(0,-1,5,3,skin);
  if(u.kind==='gunner'||u.kind==='captain'&&u.gun!==3){let barrel=8+u.gun*3;rect(2,-2,barrel,4,black);rect(2,-2,barrel,1,'#b4cddd');rect(barrel,-2,2,4,gold)}else{rect(5,-3,2,6,gold);rect(7,-1,8,2,u.iron?'#4c217d':tintWeapon(u));rect(8,-1,8,1,'#fffde7')}
  ctx.restore()
 }
@@ -1041,7 +1111,7 @@ function draw(){
  if(g.br){c.beginPath();c.rect(cam.x-l,cam.y-h,l*2,h*2);c.arc(0,0,g.zone,0,TAU);c.fillStyle='#b4135266';c.fill('evenodd');circ(0,0,g.zone,'#ff8bb5',4)}
  rect(cam.x-l,cam.y-h,l*2,h*2,'rgba(9,22,76,'+(.19-.19*cos(t*.048))+')');
  for(let o of g.drops)if(vis(o)){let {x,y,tier:k,type}=o;y+=sin(t*3+x)*3;let col=colors[k];if(k>1){rect(x-5,y-68,10,66,grad(y-68,66,col+'00',col+'bb'));circ(x,y,16,col,2)}
- if(type==='fruit')fruitIcon(o.id,x,y,3.5);else if(type==='chest'){rect(x-12,y-9,24,19,'#683421');rect(x-11,y-7,22,6,'#e49230');rect(x-12,y,24,3,'#ffdb6c');rect(x-3,y-2,6,8,'#fff18a')}else{rect(x-8,y-8,16,17,type==='heal'?'#c8314e':'#192941');txt(type==='heal'?'+':type==='buff'?'ϟ':'⚔',x,y+6,17,type==='heal'?'white':col)}}
+ if(type==='chest'){rect(x-12,y-9,24,19,'#683421');rect(x-11,y-7,22,6,'#e49230');rect(x-12,y,24,3,'#ffdb6c');rect(x-3,y-2,6,8,'#fff18a')}else{rect(x-8,y-8,16,17,type==='heal'?'#c8314e':'#192941');txt(type==='heal'?'+':type==='buff'?'ϟ':'⚔',x,y+6,17,type==='heal'?'white':col)}}
  for(let o of g.magic)renderMagic(o);if(screenName==="play")sight(p);for(let u of g.units)if(vis(u)){
  let {x,y}=u,z=u.boss?3.6:u.elite?2.6:1.85,friend=u.team===0;
  c.save();c.translate(x+sin(t/12)*6,y+11);c.scale(1,.38);circ(0,0,z*10,'#12263866');c.restore();
@@ -1062,7 +1132,7 @@ function draw(){
  else if(type==='tracer'){for(let w of [7,2])line(x,y,x+cos(a)*e.r,y+sin(a)*e.r,w===2?'white':col,w*(1-k))}
  else if(type==='spark')rect(x+cos(a)*r,y+sin(a)*r,4,4,col);
  else if(type==='slash'){c.beginPath();c.arc(x,y,e.r*.84,a-1.4+k,a+.45+k);c.strokeStyle=col;c.lineWidth=9*(1-k);c.stroke()}
- else if(type==='arc')boltInk(x,y,a,e.r,k,col);else if(['will','crack'].includes(type)){for(let j=0;j<(type==='arc'?1:11);j++){let b=a+j*.57,X=x,Y=y;for(let m=1;m<=7;m++){let L=(type==='arc'?e.r:r)*m/7,U=x+cos(b)*L+rand(13)-6,V=y+sin(b)*L+rand(13)-6;line(X,Y,U,V,'#201129',7);line(X,Y,U,V,col,3);X=U;Y=V}}}
+ else if(type==='arc')boltInk(x,y,a,e.r,k,col);else if(type==='will')conquer(e,k);else if(type==='crack'){for(let j=0;j<(type==='arc'?1:11);j++){let b=a+j*.57,X=x,Y=y;for(let m=1;m<=7;m++){let L=(type==='arc'?e.r:r)*m/7,U=x+cos(b)*L+rand(13)-6,V=y+sin(b)*L+rand(13)-6;line(X,Y,U,V,'#201129',7);line(X,Y,U,V,col,3);X=U;Y=V}}}
  else{circ(x,y,type==='vortex'?e.r-r:r,col,6*(1-k));circ(x,y,r*.86,col+'33')}
  c.globalAlpha=1}
  c.restore();if(g.flash>0)rect(0,0,W,H,'#fff4c622');hud(p)
@@ -1094,7 +1164,7 @@ function icons(){document.querySelectorAll('canvas.art').forEach(q=>{ctx=q.getCo
  if(i===6){rect(2,4,20,8,'#f9b73b');rect(4,6,16,4,'#2b303c');rect(6,3,12,11,'#ffd668');rect(9,14,6,5,'#ed9f31');rect(5,19,14,3,'#ffce61');rect(8,4,3,7,'#fff7c1')}
  if(i===7){for(let j=0;j<8;j++)rect(9+cos(j*.785)*8,9+sin(j*.785)*8,6,6,'#f5c568');circ(12,12,9,'#ffda84');circ(12,12,4,'#10243b')}
  if(i===8)skull(12,12,1.25);ctx=c})}
-const icon=i=>'<canvas class=art width=24 height=24 data-i='+i+'></canvas>',nav=i=>btn(icon(i)+tabs[i],"page('"+tabs[i]+"')");
+const icon=i=>'<canvas class=art width=24 height=24 data-i='+i+'></canvas>',nav=i=>i===2?btn(icon(2)+'Fruit Vault','vault()','vaultLink'):i===3?btn(icon(8)+'Races','raceMenu()'):btn(icon(i)+tabs[i],"page('"+tabs[i]+"')");
 function labStart(rank){
  let p=g.p
  if(!p.life){g.units=[p];g.magic=[];g.shots=[];p.stun=p.burn=p.slow=0}
@@ -1119,23 +1189,144 @@ function labFruit(i){
 }
 function sandboxMenu(){
  let p=g.p,f=F[p.fruit]
- choice('Sandbox','v1.5 • All fruits unlocked • Max mastery',
+ choice('Sandbox','v1.6 • All fruits unlocked • Max mastery',
  '<div class="lab"><div class="row">'+btn('▶ Practice','labStart()','gold')+btn('Spawn enemy','labStart(0)')+btn('Spawn boss','labStart(2)')+btn('Clear','g.units=[g.p];g.magic=[];g.shots=[];g.drops=[];sandboxMenu()')+btn('Main menu','home()')+'</div>'+
  '<div class="row">'+btn('Energy '+(g.freeEnergy?'∞':'normal'),'g.freeEnergy=!g.freeEnergy;sandboxMenu()')+btn('Cooldowns '+(g.noCD?'off':'on'),'g.noCD=!g.noCD;sandboxMenu()')+'</div>'+
  '<div class="row">'+guns.map((w,i)=>btn(w.name,'g.p.gun='+i+';sandboxMenu()',p.gun===i?'gold':'')).join('')+'</div>'+
  '<div style="color:#8deee2">'+guns[p.gun].note+'</div><div class=selectedFruit><canvas id=labArt width=180 height=180></canvas><div><b id=labName>'+f.name+'</b><div id=labMoves>'+f.names.join(' · ')+'</div></div></div><div class="orchard">'+F.map((v,i)=>btn(icon(10+i)+v.name.split(' ')[0],'labFruit('+i+')',p.fruit===i?'gold':'')).join('')+'</div></div>')
  icons();labFruit(p.fruit)
 }
-function home(){binding=-1;g=null;clearInput();screenName='home';save();ui.innerHTML='<header><b style="border-color:'+tint(7)+'">'+icon(8)+' '+(d.wear[8]?'Sea Lord '+d.wear[8]:'Captain')+'</b><b class=push><span style="color:#ffc64b">◉</span> '+d.gold+'</b><b style="color:#91f4ff">◆ '+d.pearls+'</b>'+btn(d.music?'♫':'× ♫','mute()')+'</header><div class=logo><h1>Grand Seas</h1><div class=sub>◆ BATTLE LEGENDS · v1.5 ◆</div>'+btn('⚔ &nbsp; Play PvE<small>Endless Survival</small>','start()','gold')+btn('⚓ &nbsp; Play PvP<small>Battle Royale · Offline Bots</small>',"page('Battle Royale')")+btn('⚙ Sandbox<small>Test every fruit and weapon</small>','start(false,false,true)')+'</div><footer>'+tabs.map((_,i)=>nav(i)).join('')+'</footer>';localize(ui);icons()}
-function back(){binding=-1;if(!g)home();else if(screenName==='Pause')play();else page('Pause')}
+const races=[
+ ['Human','+12% weapon power','#ffb363'],
+ ['Sharkman','+16% movement speed','#5de9ed'],
+ ['Angel','+2 HP per second','#fff1ae'],
+ ['Demon','+15% fruit damage','#ff697f'],
+ ['Giant','+35% maximum health','#ccadff']
+]
+function migrate16(){
+ d.gems??=500
+ if(!Number.isInteger(d.race)||!races[d.race])d.race=0
+ if(!Array.isArray(d.vault)){
+ let held=[...new Set([d.fruit,0,...Object.keys(d.master).map(Number)])].filter(i=>F[i])
+ d.vault=held.slice(0,5);d.legacy=held.slice(5)
+ }
+ d.legacy??=[]
+ if(!d.vault.includes(d.fruit))d.fruit=d.vault[0]
+ for(let id of d.vault)d.master[id]??=0
+}
+function gemCount(){return '<span class="gemcount"><i></i>'+d.gems+' <small>Gems</small></span>'}
+function slots(action){
+ return '<div class="slots">'+Array.from({length:5},(_,k)=>{
+ let i=d.vault[k],f=F[i]
+ return f?btn(icon(i+10)+'<b>'+f.name.split(' ')[0]+'</b><small>'+(action==='replaceSlot'?'Replace':i===d.fruit?'Equipped':rar[f.t])+'</small>',action+'('+k+')','slot '+(i===d.fruit?'active':'')):'<div class="slot empty">◇</div>'
+ }).join('')+'</div>'
+}
+function vault(){
+ if(g)return
+ screenName='vault'
+ if(d.reveal!=null)return revealFruit()
+ let f=F[d.fruit]
+ panel('Fruit Vault','<div class="port"><div class="spaceRow">'+gemCount()+'<b>'+d.vault.length+' / 5</b></div>'+
+ '<div class="feature" style="--a:'+f.col+'">'+icon(d.fruit+10)+'<div><strong>'+f.name+'</strong><p>'+rar[f.t]+' · '+f.cat+' · M'+mastery(d.fruit)+'</p>'+btn('Abilities & mastery','detail('+d.fruit+')')+'</div></div>'+
+ slots('wearFruit')+'<div class="launch">'+btn('Roll fruit  ·  50 ◈','spinFruit()','gold',d.gems<50)+btn('Collection','page(tabs[2])')+'</div><p class="subtle">Earn 10 gems per survival wave. No stored duplicates.</p>'+
+ (d.legacy.length?'<details><summary>Previous unlocks</summary>'+d.legacy.map(i=>btn(F[i].name,'restoreFruit('+i+')')).join('')+'</details>':'')+'</div>')
+ icons()
+}
+function wearFruit(k){if(g||d.reveal!=null||!F[d.vault[k]])return;d.fruit=d.vault[k];save();vault()}
+function restoreFruit(i){if(g||d.reveal!=null||!d.legacy.includes(i))return;d.reveal=i;save();revealFruit()}
+let opening=null
+function spinFruit(){
+ if(g||screenName!=='vault'||d.gems<50||d.reveal!=null)return
+ let available=F.map((f,i)=>i).filter(i=>!d.vault.includes(i)&&!d.legacy.includes(i))
+ if(!available.length){toast('All fruits discovered');return}
+ let tiers=[18,20,22,18,14,8].map((weight,t)=>({weight,list:available.filter(i=>F[i].t===t)})).filter(v=>v.list.length)
+ let roll=random()*tiers.reduce((n,v)=>n+v.weight,0)
+ let id=pick((tiers.find(v=>(roll-=v.weight)<0)||tiers.at(-1)).list)
+ d.gems-=50;d.reveal=id
+ if(d.vault.length<5){d.vault.push(id);d.master[id]??=0}
+ save();unlock();screenName='opening'
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return revealFruit()
+ panel('Fruit Vault','<div class="summon"><canvas id="ritual" width="960" height="540"></canvas>'+btn('Skip animation','revealFruit()')+'</div>',false)
+ opening={at:T,id,phase:0};sound(96,.48)
+}
+function ritualFrame(){
+ let o=opening
+ if(!o||screenName!=='opening')return
+ let u=min(1,(T-o.at)/2.6)
+ if(u>=1)return revealFruit()
+ let b=$('ritual').getContext('2d'),f=F[o.id],ink=colors[f.t],release=clamp((u-.62)/.24,0,1),rush=min(1,u/.62)
+ if(!o.phase&&u>.62){o.phase=1;sound(290,.28);sound(580,.48,false,'sine',.09)}
+ b.save();b.clearRect(0,0,960,540);b.translate(480,265)
+ let glow=b.createRadialGradient(0,0,1,0,0,430);glow.addColorStop(0,u<.61?'#30cfd9':ink);glow.addColorStop(.52,'#14446777');glow.addColorStop(1,'#09162900')
+ b.fillStyle=glow;b.fillRect(-480,-265,960,540)
+ for(let j=0;j<3;j++){
+ b.save();b.rotate((j%2?-1:1)*(u*2+rush**3*4))
+ let r=105+j*47+26*sin(u*4+j)+release*130
+ b.lineWidth=j===1?4:1.7;b.strokeStyle=j===1?'#ffdf89':'#b2faff';b.globalAlpha=.72*(1-release*.8)
+ for(let k=0;k<8;k++){b.rotate(TAU/8);b.beginPath();b.arc(0,0,r,.06,.71);b.stroke();b.fillStyle=b.strokeStyle;b.fillRect(r-5,-5,10,10)}
+ b.restore()
+ }
+ for(let j=0;j<84;j++){
+ let a=j*2.4+u*3,r=(60+j*7)*(1-rush)+release*(110+j*6),x=cos(a)*r,y=sin(a)*r
+ b.fillStyle=j%3?'#ffecab':ink;b.globalAlpha=.6+.4*sin(13*u+j);b.fillRect(x,y,3+j%5,3+j%5)
+ }
+ b.globalAlpha=1
+ if(u<.635){
+ b.rotate(.09*sin(90*u)*rush**4);b.scale(1+.12*rush,1+.12*rush)
+ for(let side of [-1,1]){
+ b.save();b.scale(side,1);b.fillStyle='#193753';b.strokeStyle='#efc271';b.lineWidth=6
+ let half=new Path2D('M0 -111L79 -51L64 53L0 106Z');b.fill(half);b.stroke(half)
+ b.fillStyle='#346787';b.fill(new Path2D('M0 -109L78 -51L0 -22Z'));b.fillStyle='#0f233c';b.fill(new Path2D('M0 -22L76 -50L63 50L0 103Z'))
+ b.fillStyle='#ffdc79';b.fillRect(0,-10,72,19);b.restore()
+ }
+ b.fillStyle='#fffbd1';b.fill(new Path2D('M0 -32L23 0L0 32L-23 0Z'))
+ }else{
+ b.fillStyle='rgba(255,251,219,'+(1-release)**3+')';b.fillRect(-480,-265,960,540)
+ let prev=ctx;ctx=b;fruitIcon(o.id,0,0,10+10*release+2*sin(release*Math.PI));ctx=prev
+ }
+ b.restore()
+}
+function revealFruit(){
+ if(g||d.reveal==null)return
+ opening=null;screenName='reveal'
+ let i=d.reveal,f=F[i],stored=d.vault.includes(i)
+ panel('Fruit Vault','<div class="port reveal" style="--a:'+f.col+'">'+gemCount()+'<div class="prize">'+icon(i+10)+'</div><strong>'+f.name+'</strong><p>'+rar[f.t]+' · '+f.cat+'</p>'+
+ (stored?'<div class="launch">'+btn('Equip','settle(true)','gold')+btn('Keep in vault','settle(false)')+'</div>':'<p>Vault full. Pick a fruit to replace.</p>'+slots('replaceSlot')+btn(d.legacy.includes(i)?'Cancel':'Discard result','settle(false)'))+'</div>',false)
+ icons()
+}
+function replaceSlot(k){
+ if(g||d.reveal==null||d.vault.includes(d.reveal)||!F[d.vault[k]])return
+ let id=d.reveal,old=d.vault[k]
+ if(!confirm(tr('Replace')+' '+tr(F[old].name)+' → '+tr(F[id].name)+'?'))return
+ let legacy=d.legacy.indexOf(id)
+ if(legacy>=0)d.legacy[legacy]=old
+ d.vault[k]=id;d.master[id]??=0
+ if(d.fruit===old)d.fruit=id
+ settle(false)
+}
+function settle(equipNow){
+ if(g||d.reveal==null)return
+ if(equipNow&&d.vault.includes(d.reveal))d.fruit=d.reveal
+ d.reveal=null;save();vault()
+}
+function raceMenu(){
+ if(g)return
+ screenName='races'
+ panel('Races','<div class="crew">'+races.map(([name,buff,col],i)=>'<button style="--a:'+col+'" class="outfit '+(i===d.race?'active':'')+'" onclick="chooseRace('+i+')"><canvas width=200 height=180 id="suit'+i+'"></canvas><b>'+name+'</b><span>'+buff+'</span><small>'+(d.race===i?'Equipped':'Equip')+'</small></button>').join('')+'</div>')
+ for(let i=0;i<5;i++){ctx=$('suit'+i).getContext('2d');sprite({kind:'captain',gun:3,a:.46,walk:0,race:i},91,112,i===4?4.32:4.72,races[i][2]);ctx=c}
+}
+function chooseRace(i){if(g||!races[i])return;d.race=i;save();raceMenu()}
+
+function home(){opening=null;binding=-1;g=null;clearInput();screenName='home';save();ui.innerHTML='<header><b style="border-color:'+tint(7)+'">'+icon(8)+' '+(d.wear[8]?'Sea Lord '+d.wear[8]:'Captain')+'</b><b class=push><span style="color:#ffc64b">◉</span> '+d.gold+'</b><b style="color:#91f4ff">◆ '+d.pearls+'</b>'+gemCount()+btn(d.music?'♫':'× ♫','mute()')+'</header><div class=logo><h1>Grand Seas</h1><div class=sub>◆ BATTLE LEGENDS · v1.6 ◆</div>'+btn('⚔ &nbsp; Play PvE<small>Endless Survival</small>','start()','gold')+btn('⚓ &nbsp; Play PvP<small>Battle Royale · Offline Bots</small>',"page('Battle Royale')")+btn('⚙ Sandbox<small>Test every fruit and weapon</small>','start(false,false,true)')+'</div><footer>'+tabs.map((_,i)=>nav(i)).join('')+'</footer>';localize(ui);icons()}
+function back(){if(screenName==='opening')return revealFruit();if(screenName==='reveal')return;binding=-1;if(!g)home();else if(screenName==='Pause')play();else page('Pause')}
 function page(s){binding=-1;unlock();clearInput();save();screenName=s;let b='',p=g?.p;
- if(s==='Battle Royale')b='<p>40 captains • Offline bots only. Find gear and fruits. Stay inside the ring. All fruit moves unlock on pickup. No saved combat upgrades.</p>'+btn('Solo • 39 bots','start(true)','gold')+' '+btn('Duo • AI crewmate','start(true,true)');
- if(s==='Pause')b='<p>'+clock(g.time)+' · '+g.kills+' eliminations · '+floor(g.damage)+' damage</p><div class=row>'+btn('Resume','play()','gold')+(!g.br?nav(1)+nav(2)+nav(3):'')+nav(7)+btn('Restart','start(g.br,g.duo)')+btn('End voyage','finish(false)')+'</div>';
+ if(s==='Battle Royale')b='<p>40 captains • Offline bots. Stay in the ring. All moves of your equipped fruit are ready.</p>'+btn('Solo • 39 bots','start(true)','gold')+' '+btn('Duo • AI crewmate','start(true,true)');
+ if(s==='Pause')b='<p>'+clock(g.time)+' · '+g.kills+' eliminations · '+floor(g.damage)+' damage</p><div class=row>'+btn('Resume','play()','gold')+(!g.br?nav(1):'')+nav(7)+btn('Restart','start(g.br,g.duo)')+btn('End voyage','finish(false)')+'</div>';
  if(s===tabs[1]){
  b='<p>'+(g?g.points+' stat points · '+g.tokens+' talent points':'Each survival level grants 3 stat points and 1 talent point. Builds reset each voyage.')+'</p><div class=grid>'+stats.map((v,i)=>'<div class=box>'+v+' '+(g?g.build[i]+' '+btn('+','stat('+i+')','',!g.points):'')+'<br><small>'+['Weapon damage','Maximum HP','Armor and energy','Movement and gun speed','Will damage','Fruit damage','HP and energy regeneration','Critical chance'][i]+'</small></div>').join('')+'</div>'+(g?btn('Reset stats','g.points+=g.build.reduce((a,b)=>a+b,0);g.build.fill(0);page(tabs[1])'):'');
  b+='<div class=grid>'+paths.map((v,i)=>'<div class=box><h3>'+v+'</h3>'+talents[i].map((n,j)=>{let k=i+'-'+(j+1);return (j===2?'<div>└─ ◆ ─┘</div>':'')+btn((g?.tree[k]?'✓ ':'')+n,'talent('+i+','+(j+1)+')',j===2?'gold':'',!g||!g.tokens||g.tree[k]||j===2&&!(has(i,1)&&has(i,2)))+' <small>'+desc[i][j]+'</small><br>'}).join('')+'</div>').join('')+'</div><h3>Spiritual mastery • Z</h3><div class=grid>'+spirits.map((n,i)=>'<div class=box>'+btn(n,'d.spirit='+i+';page(tabs[1])',d.spirit===i?'gold':'')+'<p>'+d.sp[i]+' casts</p>'+[['Wider wave','Empower blade','Double shock'],['Longer guard','Shield','Armor pierce'],['Longer sight','Auto evade','Triple evade']][i].map((a,j)=>btn((d.path[i+'-'+j]?'✓ ':'')+a+' · '+[3,10,24][j],'learn('+i+','+j+')','',d.sp[i]<[3,10,24][j]||d.path[i+'-'+j])).join('')+'</div>').join('')+'</div>'}
- if(s===tabs[2]||s===tabs[3]){
- b='<p>'+d.gold+' gold · '+(g?'Gear tier '+(g.gear||0)+' · +'+p.weapon+' weapon damage':'Chests unlock fruits permanently. Gear lasts one voyage.')+' · Select a fruit to view abilities and equip.</p><div class=grid>'+F.map((f,i)=>s===tabs[3]&&i&&d.master[i]===undefined?'':btn(icon(10+i)+' <span style="color:'+colors[f.t]+'">'+f.name+'</span><br><small>'+f.cat+' · '+(i&&d.master[i]===undefined?'Undiscovered':'M'+mastery(i))+'</small>','detail('+i+')',d.fruit===i?'chosen':'')).join('')+'</div>'}
+ if(s===tabs[2]){
+ b=btn('Fruit Vault','vault()','gold')+'<div class=grid>'+F.map((f,i)=>btn(icon(10+i)+' <span style="color:'+colors[f.t]+'">'+f.name+'</span><br><small>'+f.cat+' · '+(d.vault.includes(i)?'M'+mastery(i):d.master[i]==null?'Undiscovered':'Roll in the Fruit Vault')+'</small>','detail('+i+')',d.fruit===i?'chosen':'')).join('')+'</div>'}
  if(s===tabs[0])b=passPage();
  if(s===tabs[4])b=challenges();
  if(s===tabs[5])b='<p>Cosmetic rewards from both pass tracks. Press '+keyName(15)+' to emote.</p><div class=grid>'+rewards.slice(0,9).map((v,i)=>'<div class=box><h3 style="color:'+tint(i)+'">'+v+'</h3>'+[0,...(d.skins[i]||[])].map(k=>btn(k?'Style '+k:'Default','wear('+i+','+k+')',(d.wear[i]||0)===k?'gold':'')).join('')+'</div>').join('')+'</div>';
@@ -1146,9 +1337,9 @@ function page(s){binding=-1;unlock();clearInput();save();screenName=s;let b='',p
 function stat(i){g.build[i]++;g.points--;page(tabs[1])}
 function talent(i,j){g.tokens--;g.tree[i+'-'+j]=1;page(tabs[1])}
 function learn(i,j){d.path[i+'-'+j]=1;page(tabs[1])}
-function detail(i){let f=F[i],m=mastery(i),ok=!i||d.master[i]!==undefined;panel(f.name,'<div class=portrait>'+icon(10+i)+'</div><p>'+rar[f.t]+' · '+f.cat+' · Mastery '+m+'/600 · '+f.pass+' +'+f.pct+'%</p><p>'+traits[i]+'</p>'+f.names.map((n,j)=>'<div class=box>'+keyName(j+6)+' • '+n+' · M'+unlocks[j]+'</div>').join('')+'<h3>Mastery tree</h3><div class=row>'+nodes.map((n,j)=>btn((d.nodes[i+'-'+j]?'✓ ':'')+n+' M'+[3,6,6,25][j]+' • '+(j+1)*50+'g','fruitNode('+i+','+j+')','',!ok||d.nodes[i+'-'+j]||m<[3,6,6,25][j]||d.gold<(j+1)*50||j>0&&!d.nodes[i+'-0']||j===3&&!(d.nodes[i+'-1']&&d.nodes[i+'-2']))).join('')+'</div><p>Reach → Force + Efficiency → Awakening</p>'+btn(ok?'Equip':'Find in treasure','equip('+i+')','gold',!ok)+' '+btn('Collection','page(tabs[2])'));icons()}
+function detail(i){let f=F[i],m=mastery(i),ok=d.vault.includes(i);panel(f.name,'<div class=portrait>'+icon(10+i)+'</div><p>'+rar[f.t]+' · '+f.cat+' · Mastery '+m+'/600 · '+f.pass+' +'+f.pct+'%</p><p>'+traits[i]+'</p>'+f.names.map((n,j)=>'<div class=box>'+keyName(j+6)+' • '+n+' · M'+unlocks[j]+'</div>').join('')+'<h3>Mastery tree</h3><div class=row>'+nodes.map((n,j)=>btn((d.nodes[i+'-'+j]?'✓ ':'')+n+' M'+[3,6,6,25][j]+' • '+(j+1)*50+'g','fruitNode('+i+','+j+')','',!ok||d.nodes[i+'-'+j]||m<[3,6,6,25][j]||d.gold<(j+1)*50||j>0&&!d.nodes[i+'-0']||j===3&&!(d.nodes[i+'-1']&&d.nodes[i+'-2']))).join('')+'</div><p>Reach → Force + Efficiency → Awakening</p>'+btn(ok?'Equip':'Roll in the Fruit Vault','equip('+i+')','gold',!ok)+' '+btn('Collection','page(tabs[2])'));icons()}
 function fruitNode(i,j){d.nodes[i+'-'+j]=1;d.gold-=(j+1)*50;save();detail(i)}
-function equip(i){d.fruit=i;if(g)g.p.fruit=i;page(tabs[2])}
+function equip(i){if(!g&&d.vault.includes(i)){d.fruit=i;save();vault()}}
 function wear(i,k){d.wear[i]=k;page(tabs[5])}
 const tasks=['Defeat survival enemies','Clear waves','Use spiritual powers','Open treasure chests','Defeat rival captains','Defeat bosses','Reach wave','Win battle royale','Deal fruit damage','Claim daily rewards'],goals=[150,15,25,10,5,10,50,3,100000,20],period=i=>86400000*(i<5?1:7),epoch=i=>floor(Date.now()/period(i));
 function task(i){let k=epoch(i),q=d.quests[i];if(q?.k!==k)q=d.quests[i]={k,v:0,done:false,target:Math.ceil(goals[i]*[.8,1,1.1][(k+i)%3])};return q}
@@ -1181,9 +1372,9 @@ onblur=()=>{clearInput();if(screenName==='play')page('Pause')};
 let then=performance.now(),acc=0;
 function loop(now){let dt=min(.1,(now-then)/1000);then=now;T+=dt;music();
  if(screenName==='play'){if(g.stop>0)g.stop-=dt;else{acc+=dt;while(acc>=1/60&&screenName==='play'){tick(1/60);acc-=1/60}}}
- if(g){draw();if(g.over)endingArt()}else menu();
+ if(g){draw();if(g.over)endingArt()}else{menu();ritualFrame()}
  if(screenName==='Victory'&&d.wear[5])for(let i=0;i<65;i++)rect(i*113%W,(T*100+i*47)%H,5,9,tint(5));if(screenName===tabs[4])for(let i of [0,5]){let s=floor((period(i)-Date.now()%period(i))/1000);$('timer'+i).textContent=floor(s/3600)+'h '+clock(s%3600)}
  requestAnimationFrame(loop)}
 document.addEventListener('visibilitychange',()=>{if(document.hidden){if(screenName==='play')page('Pause');save();audio?.suspend()}else{then=performance.now();audio?.resume()}});
-season();home();requestAnimationFrame(loop)
+migrate16();season();home();requestAnimationFrame(loop)
 </script></html>
